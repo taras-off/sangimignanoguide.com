@@ -232,8 +232,8 @@ def header(lang, slug, menu):
 def footer(lang):
     t = T[lang]; root = path_for(lang, '')
     langs = ''.join(f'<a href="{path_for(l, "")}">{LANG_NAME[l]}</a>' for l in LANGS)
-    pp = '/privacy-policy.html' if lang == 'en' else f'/{lang}/privacy-policy.html'
-    ad = '/affiliate-disclosure.html' if lang == 'en' else f'/{lang}/affiliate-disclosure.html'
+    pp = '/privacy-policy' if lang == 'en' else f'/{lang}/privacy-policy'
+    ad = '/affiliate-disclosure' if lang == 'en' else f'/{lang}/affiliate-disclosure'
     return f'''<footer><div class="wrap"><div class="fcols">
 <div><div class="fbrand">{t["brand_a"]}<span>{t["brand_b"]}</span></div><p class="small">A TouringBee project</p></div>
 <div><h3>{t["explore"]}</h3><a href="{root}san-gimignano-self-guided-walking-tour/">{t["app"]}</a><a href="{root}guides/">{t["all_guides"]}</a><a href="https://touringbee.com/shop-tbee/" target="_blank" rel="noopener">{t["all_tours"]}</a></div>
@@ -372,7 +372,7 @@ def legal_pages():
         L = json.load(open(src, encoding='utf-8'))
         for key in ('privacy', 'disclosure'):
             page = L[key]; fn = 'privacy-policy.html' if key == 'privacy' else 'affiliate-disclosure.html'
-            url = BASE + f'{pre}/{fn}'
+            url = BASE + f'{pre}/{fn[:-5]}'
             out = f'''<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(page["title"])} | San Gimignano Guide</title><meta name="description" content="{html.escape(page["title"])}"><link rel="canonical" href="{url}">
 <link rel="icon" href="/favicon.ico" sizes="any"><style>{CSS}</style></head><body>
