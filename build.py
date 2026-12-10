@@ -48,6 +48,33 @@ T = {
    guides_title='San Gimignano guides', guides_h1='All San Gimignano guides', guides_desc='Every guide on this site: tickets, timing, getting there, what to see and how to walk San Gimignano on your own.',
    nf_title='Page not found', nf_p='This page does not exist. Start from the complete guide:',
    preview_cap='A 30-second preview of the San Gimignano audio guide (English).',
+   pc_rating='★ 4.6 App Store', pc_users='TouringBee app · iOS & Android', pc_title='San Gimignano Self-Guided Audio Tour', pc_badge='Instant access',
+   pc_price='€9.99', pc_access='· 1 year access, no subscription',
+   pc_f=['100% offline — no Wi-Fi or data needed', 'Offline GPS map — you start each story yourself at the spot',
+         '15 stops, from Porta San Giovanni to the Rocca fortress', '7 languages: EN, ES, FR, DE, IT, PL, RU', 'Works on iOS & Android',
+         'About 1 hour of audio — the visit itself takes longer'],
+   pc_buy='Buy the Audio Guide', pc_demo='Listen to Demo', pc_alt='San Gimignano self-guided audio tour in the TouringBee app',
+   chips=['GPS map', '100% offline', '7 languages', '15 stops · ~1 h audio', 'iOS & Android'],
+   h_rating='★ 4.6 App Store · self-guided audio walk', h_sub='Tickets, timing and how to visit — plus a self-paced audio walk for the town itself.',
+   h_inside="See What's Inside", h_preview='Listen to Preview', h_pass='Buy the San Gimignano Pass',
+   pv_h='Hear the guide before you go', pv_p='A 30-second sample — the same voice that walks you from Porta San Giovanni to the Rocca.',
+   in_h='What Is This Tour?', in_p='A self-guided audio tour you play on your phone as you walk. An offline GPS map shows where you are, and you start each story yourself when you reach the spot — so you keep your eyes on the towers, not on a screen. Buy once, use offline, keep it for a year.',
+   d_h="What You'll Discover on the Walk", d_p='A few of the places and stories on the route — the full walk unfolds in the guide as you go.',
+   d=[('walls-gate-800.webp','San Giovanni Gate','Where pilgrims on the road to Rome came through the walls.'),
+      ('arch-lane-800.webp','Saffron and the merchants','The spice trade that paid for a skyline of towers.'),
+      ('piazza-wide-800.webp','Palazzo Comunale & Torre Grossa','The town hall that built the tallest tower — and then set the limit.'),
+      ('piazza-duomo-towers-1024.webp','The Salvucci towers','Two towers, one family, and the rivalry behind them.'),
+      ('vineyard-towers-800.webp','The vineyards','Vernaccia, the wine that became Italy\'s first DOC, grows right below the walls.'),
+      ('skyline-768.webp','Rocca di Montestaffoli','The old fortress where the walk ends, with the towers in front of you.')],
+   how_h='How the Audio Tour Works', how=[('Buy the guide','One payment, instant access. No subscription.'),('Download the app','Get the TouringBee app on iOS or Android and download the tour on Wi-Fi.'),('Start at the gate','Open the guide at Porta San Giovanni, follow the offline map and start each story yourself.'),('Pause & resume','Go at your own pace, stop for the Duomo or the tower, and pick up where you left off.')],
+   how_btn='Get the Audio Guide',
+   pa_h='Book Tickets & Guided Tours', pa_p='Want to go inside, or prefer a live guide? These are the partners we use.',
+   pa=[('Tiqets','San Gimignano Pass','Duomo, Torre Grossa and civic museums · mobile ticket','https://www.tiqets.com/en/san-gimignano-attractions-c104921/tickets-for-san-gimignano-pass-p974610/?partner=touringbee_limited-180893&amp;tq_campaign=sangimignanoguide','piazza-wide-800.webp','Book on Tiqets →'),
+       ('GetYourGuide','Guided tours & day trips','Walking tours, wine tastings, trips from Florence and Siena','https://www.getyourguide.com/san-gimignano-l527/?partner_id=0M4BUCG&amp;utm_medium=travel_agent','vineyard-towers-800.webp','Book on GetYourGuide →'),
+       ('Booking.com','Hotels in San Gimignano','Stay inside the walls or in the vineyards','https://www.booking.com/searchresults.html?ss=San+Gimignano&amp;aid=1437498','hill-olives-1024.webp','See hotels →')],
+   mt_h='More Audio Tours in Tuscany', mt=[('Florence','Self-guided city walk · offline','https://touringbee.com/product/florence-city-tour/'),('Pisa','Self-guided city walk · offline','https://touringbee.com/product/pisa-city-tour/')], mt_btn='View tour →',
+   au_h='About the Author', au_p=['This guide is written by <strong>Eugene</strong>, founder of TouringBee and of the travel-content network paris10.travel. He worked as a tour guide before building TouringBee\'s self-guided audio tours, including the San Gimignano walk.','Every price, opening hour and timetable on this site is checked against the official museum, cathedral and town websites, with the season it was verified for. The aim is to leave you more confident and better prepared — and, if you want the full story on the spot, to walk it with you through the app.'],
+   fi_h='Walk San Gimignano With Every Story in Your Ears', fi_p='The towers, the families who built them, and the stories you will not read on the signs.', fi_btn='Get the Audio Tour — €9.99',
  ),
  'ru': dict(brand_a='San Gimignano', brand_b='Guide', guides='Статьи', all_guides='Все статьи',
    buy='Купить аудиогид — €9,99', buy_short='Купить €9,99', pass_btn='Билеты San Gimignano Pass', trips_btn='Экскурсии и поездки',
@@ -63,6 +90,33 @@ T = {
    guides_title='Статьи о Сан-Джиминьяно', guides_h1='Все статьи о Сан-Джиминьяно', guides_desc='Все статьи сайта: билеты, когда ехать, как добраться, что посмотреть и как пройти Сан-Джиминьяно самостоятельно.',
    nf_title='Страница не найдена', nf_p='Такой страницы нет. Начните с полного путеводителя:',
    preview_cap='Фрагмент аудиогида по Сан-Джиминьяно на русском (30 секунд).',
+   pc_rating='★ 4,6 в App Store', pc_users='Приложение TouringBee · iOS и Android', pc_title='Аудиогид по Сан-Джиминьяно', pc_badge='Мгновенный доступ',
+   pc_price='€9,99', pc_access='· доступ на год, без подписки',
+   pc_f=['100% офлайн — без Wi-Fi и мобильного интернета', 'Офлайн-карта с GPS — каждый рассказ вы включаете сами на месте',
+         '15 точек от ворот Порта-Сан-Джованни до крепости Рокка', 'Есть на русском и ещё 6 языках', 'Работает на iOS и Android',
+         'Около часа аудио — сам визит занимает больше'],
+   pc_buy='Купить аудиогид', pc_demo='Послушать фрагмент', pc_alt='Аудиогид по Сан-Джиминьяно в приложении TouringBee',
+   chips=['GPS-карта', '100% офлайн', 'На русском', '15 точек · ~1 ч аудио', 'iOS и Android'],
+   h_rating='★ 4,6 в App Store · аудиопрогулка в своём темпе', h_sub='Билеты, когда ехать и как всё успеть — плюс аудиопрогулка по самому городу.',
+   h_inside='Что внутри', h_preview='Послушать фрагмент', h_pass='Купить San Gimignano Pass',
+   pv_h='Послушайте гид до поездки', pv_p='30 секунд — тот же голос, что проведёт вас от Порта-Сан-Джованни до Рокки.',
+   in_h='Что это за прогулка?', in_p='Самостоятельная аудиоэкскурсия в телефоне. Офлайн-карта с GPS показывает, где вы, а каждый рассказ вы включаете сами, когда дошли до места, — так что смотрите на башни, а не в экран. Платите один раз, слушаете офлайн, доступ на год.',
+   d_h='Что вы увидите на прогулке', d_p='Несколько мест и историй с маршрута — целиком он раскрывается в гиде по ходу прогулки.',
+   d=[('walls-gate-800.webp','Ворота Сан-Джованни','Здесь в город входили паломники по дороге в Рим.'),
+      ('arch-lane-800.webp','Шафран и купцы','Торговля пряностью, которая оплатила целый лес башен.'),
+      ('piazza-wide-800.webp','Палаццо Комунале и Торре-Гросса','Ратуша, построившая самую высокую башню — и установившая предел.'),
+      ('piazza-duomo-towers-1024.webp','Башни Сальвуччи','Две башни, одна семья и соперничество за ними.'),
+      ('vineyard-towers-800.webp','Виноградники','Верначча, первое вино Италии со статусом DOC, растёт прямо под стенами.'),
+      ('skyline-768.webp','Рокка-ди-Монтестаффоли','Старая крепость, где заканчивается прогулка, — и башни перед вами.')],
+   how_h='Как работает аудиогид', how=[('Купите гид','Один платёж, доступ сразу. Без подписки.'),('Скачайте приложение','Установите TouringBee на iOS или Android и загрузите тур по Wi-Fi.'),('Начните у ворот','Откройте гид у Порта-Сан-Джованни, идите по офлайн-карте и включайте рассказы сами.'),('Пауза в любой момент','Свой темп: зайдите в собор или на башню и продолжайте с того же места.')],
+   how_btn='Купить аудиогид',
+   pa_h='Билеты и экскурсии', pa_p='Хотите зайти внутрь или предпочитаете живого гида? Вот партнёры, которыми мы пользуемся сами.',
+   pa=[('Tiqets','San Gimignano Pass','Собор, Торре-Гросса и городские музеи · билет в телефоне','https://www.tiqets.com/ru/san-gimignano-attractions-c104921/tickets-for-san-gimignano-pass-p974610/?partner=touringbee_limited-180893&amp;tq_campaign=sangimignanoguide','piazza-wide-800.webp','Купить на Tiqets →'),
+       ('GetYourGuide','Экскурсии и поездки','Пешие экскурсии, дегустации, поездки из Флоренции и Сиены','https://www.getyourguide.com/san-gimignano-l527/?partner_id=0M4BUCG&amp;utm_medium=travel_agent','vineyard-towers-800.webp','Смотреть на GetYourGuide →'),
+       ('Booking.com','Отели в Сан-Джиминьяно','Внутри стен или среди виноградников','https://www.booking.com/searchresults.ru.html?ss=San+Gimignano&amp;aid=1437498','hill-olives-1024.webp','Смотреть отели →')],
+   mt_h='Другие аудиогиды по Тоскане', mt=[('Флоренция','Пешая аудиопрогулка · офлайн','https://touringbee.com/ru/product/progulka-po-florencii/'),('Пиза','Пешая аудиопрогулка · офлайн','https://touringbee.com/ru/product/peshehodnaya-ekskursiya-po-pize-toskana/')], mt_btn='Подробнее →',
+   au_h='Об авторе', au_p=['Путеводитель написал <strong>Евгений</strong> — основатель TouringBee и сети туристических сайтов paris10.travel. До того как создать аудиогиды TouringBee, в том числе прогулку по Сан-Джиминьяно, он работал гидом.','Все цены, часы работы и расписания на сайте сверены с официальными сайтами музеев, собора и города, с указанием сезона проверки. Задача простая: чтобы вы чувствовали себя увереннее и были лучше готовы к поездке — а если захотите всю историю на месте, прошли её вместе с приложением.'],
+   fi_h='Пройдите Сан-Джиминьяно с историями в наушниках', fi_p='Башни, семьи, которые их строили, и истории, которых нет на табличках.', fi_btn='Купить аудиогид — €9,99',
  ),
 }
 
@@ -196,11 +250,36 @@ def transform(body_md, lang, slug):
             if marker in h:
                 fn, w, hh = IMG[key]
                 h = h.replace(marker, f'<figure><img src="/img/{fn}" width="{w}" height="{hh}" loading="lazy" decoding="async" alt="{ALT[lang][key]}"></figure>\n' + marker, 1)
-    # product card before FAQ (or at end)
-    card = product_card(lang)
-    faq_h2 = re.search(r'<h2 id="[^"]+">(FAQ|Вопросы и ответы)</h2>', h)
-    h = h[:faq_h2.start()] + card + h[faq_h2.start():] if faq_h2 else h + card
+    if slug:   # articles: the audio-guide block right after the introduction
+        first = re.search(r'<h2 id=', h)
+        if first: h = h[:first.start()] + product_block(lang) + h[first.start():]
     return h1, h, toc, faq
+
+ICON = {
+ 'off': '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 2l20 20"/><path d="M5 12.5a11 11 0 0 1 14 0"/><path d="M8.5 16a6 6 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/></svg>',
+ 'pin': '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>',
+ 'route': '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h7a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h7"/></svg>',
+ 'globe': '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>',
+ 'phone': '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="7" y="3" width="10" height="18" rx="2"/><line x1="11" y1="18" x2="13" y2="18"/></svg>',
+ 'clock': '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+}
+FEAT_ICONS = ['off', 'pin', 'route', 'globe', 'phone', 'clock']
+CHIP_ICONS = ['pin', 'off', 'globe', 'clock', 'phone']
+
+def product_block(lang, uid='pc'):
+    t = T[lang]
+    feats = ''.join(f'<li>{ICON[i]} {f}</li>' for i, f in zip(FEAT_ICONS, t['pc_f']))
+    return f'''<div class="product-card" id="product">
+<img class="pc-img" width="1024" height="676" loading="lazy" decoding="async" src="/img/product-app-1024.webp" alt="{t["pc_alt"]}">
+<div class="pc-body">
+<div class="pc-rating"><b>{t["pc_rating"]}</b> · {t["pc_users"]}</div>
+<h3>{t["pc_title"]}<span class="badge">{t["pc_badge"]}</span></h3>
+<div class="pc-price">{t["pc_price"]} <small>{t["pc_access"]}</small></div>
+<ul class="features">{feats}</ul>
+<div class="pc-btns">{bokun(lang, "btn bokunButton", t["pc_buy"])}<button type="button" class="btn outline" onclick="var a=document.getElementById('{uid}-audio');a.paused?a.play():a.pause();">{t["pc_demo"]}</button></div>
+<audio id="{uid}-audio" preload="none" src="/audio/tuscanyt1_{lang}_intro.mp3"></audio>
+</div></div>
+'''
 
 def product_card(lang):
     t = T[lang]
@@ -309,6 +388,74 @@ def jsonld(lang, slug, title, desc, h1, faq, crumbs, is_pillar):
     return json.dumps({"@context": "https://schema.org", "@graph": g}, ensure_ascii=False)
 
 # ---------------------------------------------------------------- pages
+def landing(lang, bodyhtml, toc):
+    t = T[lang]
+    pass_url = t['pa'][0][3]
+    chips = ''.join(f'<div>{ICON[i]} {c}</div>' for i, c in zip(CHIP_ICONS, t['chips']))
+    # drop the body's own product section (the landing has the full product block) and split at FAQ
+    bodyhtml = re.sub(r'<h2 id="[^"]*">(The TouringBee San Gimignano audio walk|Аудиопрогулка TouringBee по Сан-Джиминьяно)</h2>.*?(?=<h2 )', '', bodyhtml, flags=re.S)
+    m = re.search(r'<h2 id="[^"]+">(FAQ|Вопросы и ответы)</h2>', bodyhtml)
+    main_part, tail = (bodyhtml[:m.start()], bodyhtml[m.start():]) if m else (bodyhtml, '')
+    tocs = ''.join(f'<li><a href="#{i}">{html.escape(x)}</a></li>' for i, x in toc if 'TouringBee' not in x)
+    disc = ''.join(f'<div class="stop"><img width="800" height="533" loading="lazy" decoding="async" src="/img/{img}" alt="{html.escape(h)}"><div class="s-body"><h3>{h}</h3><p>{p}</p></div></div>' for img, h, p in t['d'])
+    steps = ''.join(f'<div class="step"><h3>{a}</h3><p>{b}</p></div>' for a, b in t['how'])
+    partners = ''.join(f'<div class="partner"><img width="800" height="533" loading="lazy" src="/img/{img}" alt=""><div class="p-body"><div class="plabel">{lab}</div><h3>{h}</h3><div class="meta">{meta}</div><a class="btn" href="{u}" target="_blank" rel="noopener sponsored">{btn}</a></div></div>' for lab, h, meta, u, img, btn in t['pa'])
+    tours = ''.join(f'<div class="tour"><h3>{n}</h3><div class="meta">{m_}</div><a href="{u}?wpam_id=40&amp;utm_source=sangimignanoguide&amp;utm_medium=referral&amp;utm_campaign=crosssell&amp;utm_content={n.lower()}" target="_blank" rel="noopener">{t["mt_btn"]}</a></div>' for n, m_, u in t['mt'])
+    au = ''.join(f'<p>{p}</p>' for p in t['au_p'])
+    return f'''<div class="hero"><div class="wrap">
+<div class="rating">{t["h_rating"]}</div>
+<h1>{html.escape(H1_CACHE[lang])}</h1>
+<p class="hsub">{t["h_sub"]}</p>
+<div class="hbtns2">
+<a class="btn dark" href="#inside">{t["h_inside"]}</a>
+{bokun(lang, "btn bokunButton", t["pc_buy"])}
+<a class="btn ghost" href="#preview" onclick="var a=document.getElementById('pv-audio');if(a){{a.play();}}">{t["h_preview"]}</a>
+<a class="btn dark" href="{pass_url}" target="_blank" rel="noopener sponsored">{t["h_pass"]}</a>
+</div></div></div>
+<div id="preview" class="preview"><h2>{t["pv_h"]}</h2><p>{t["pv_p"]}</p><audio id="pv-audio" controls preload="none" src="/audio/tuscanyt1_{lang}_intro.mp3"></audio></div>
+<section id="inside" class="land"><div class="wrap center">
+<h2>{t["in_h"]}</h2>
+<p class="lead">{t["in_p"]}</p>
+<div class="hl">{chips}</div>
+{product_block(lang, "home")}
+</div></section>
+<section class="land"><div class="wrap prose">
+<details class="toc"><summary>{t["toc"]}</summary><ol>{tocs}</ol></details>
+{main_part}
+</div></section>
+<section class="land alt"><div class="wrap">
+<h2>{t["d_h"]}</h2><p>{t["d_p"]}</p>
+<div class="grid">{disc}</div>
+</div></section>
+<section id="how" class="land"><div class="wrap">
+<h2>{t["how_h"]}</h2>
+<div class="steps">{steps}</div>
+<p class="center" style="margin-top:22px">{bokun(lang, "btn bokunButton", t["how_btn"])}</p>
+</div></section>
+<section class="land alt"><div class="wrap">
+<h2>{t["pa_h"]}</h2><p>{t["pa_p"]}</p>
+<p class="disc">{t["aff_line"]}</p>
+<div class="partners">{partners}</div>
+</div></section>
+<section class="land"><div class="wrap">
+<h2>{t["mt_h"]}</h2>
+<div class="tours">{tours}</div>
+</div></section>
+<section class="land"><div class="wrap prose">
+{tail}
+</div></section>
+<section class="land"><div class="wrap prose">
+<h2>{t["au_h"]}</h2>
+<div class="authorbox"><img src="/img/author-eugene.webp" width="104" height="104" loading="lazy" alt="Eugene"><div>{au}</div></div>
+</div></section>
+<section class="final"><div class="wrap">
+<h2>{t["fi_h"]}</h2><p>{t["fi_p"]}</p>
+{bokun(lang, "btn bokunButton", t["fi_btn"])}
+</div></section>
+'''
+
+H1_CACHE = {}
+
 def write(rel, s):
     p = os.path.join(PUB, rel.lstrip('/'))
     if p.endswith('/'): p += 'index.html'
@@ -320,21 +467,22 @@ def build_lang(lang, arts, menu):
     for meta, body, langs_avail in arts:
         slug = meta['slug']; is_pillar = slug == ''
         h1, bodyhtml, toc, faq = transform(body, lang, slug)
+        if is_pillar: H1_CACHE[lang] = h1
         crumbs = [(t['home'], path_for(lang, ''))] + ([] if is_pillar else [(h1, path_for(lang, slug))])
         ld = jsonld(lang, slug, meta['seo_title'], meta['meta'], h1, faq, crumbs, is_pillar)
         out = head(lang, slug, meta['seo_title'], meta['meta'], ld, langs_avail, og_type='website' if is_pillar else 'article')
         out += header(lang, slug, menu) + '\n<main>\n'
         tocs = ''.join(f'<li><a href="#{i}">{html.escape(x)}</a></li>' for i, x in toc)
         if is_pillar:
-            out += f'''<div class="hero"><div class="wrap">
-<h1>{html.escape(h1)}</h1>
-<p class="byline">{t["byline"]}</p>
-<div class="herocard">{bokun(lang, "btn bokunButton", t["buy"])}
-<a class="btn dark" href="https://www.tiqets.com/{"ru" if lang=="ru" else "en"}/san-gimignano-attractions-c104921/tickets-for-san-gimignano-pass-p974610/?partner=touringbee_limited-180893&amp;tq_campaign=sangimignanoguide" target="_blank" rel="noopener sponsored">{t["pass_btn"]}</a></div>
-<p class="herometa">{t["card_meta"]}</p>
-<audio controls preload="none" src="/audio/tuscanyt1_{lang}_intro.mp3" aria-label="{t["listen"]}"></audio>
-</div></div>
+            out += landing(lang, bodyhtml, toc)
+            out += f'''</main>
+{footer(lang)}
+{sticky(lang)}
+{BOKUN_JS}
+</body></html>
 '''
+            write(path_for(lang, slug), out)
+            continue
         else:
             out += f'''<div class="arthero"><div class="wrap">
 <div class="crumbs"><a href="{path_for(lang, "")}">{t["home"]}</a> › {html.escape(h1)}</div>
@@ -361,7 +509,7 @@ def build_lang(lang, arts, menu):
     ld = json.dumps({"@context": "https://schema.org", "@type": "CollectionPage", "name": t['guides_h1'], "url": BASE + path_for(lang, 'guides'), "inLanguage": lang}, ensure_ascii=False)
     out = head(lang, 'guides', t['guides_title'] + ' | TouringBee', t['guides_desc'], ld, LANGS, 'website')
     out += header(lang, 'guides', menu) + f'''<main><div class="arthero"><div class="wrap"><h1>{t["guides_h1"]}</h1><p>{t["guides_desc"]}</p></div></div>
-<div class="wrap prose"><ul class="related">{items}</ul>{product_card(lang)}</div></main>{footer(lang)}{BOKUN_JS}</body></html>'''
+<div class="wrap prose"><ul class="related">{items}</ul>{product_block(lang)}</div></main>{footer(lang)}{BOKUN_JS}</body></html>'''
     write(path_for(lang, 'guides'), out)
 
 def legal_pages():

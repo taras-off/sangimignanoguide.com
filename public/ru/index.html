@@ -45,9 +45,9 @@ details.menu summary::-webkit-details-marker{display:none}
 .dropdown a{display:block;padding:8px 10px;text-decoration:none;color:var(--ink);font-size:15px;border-radius:8px}.dropdown a:hover{background:var(--soft)}
 .dropdown a.all{color:var(--brand-d);font-weight:600}
 .lang a{color:var(--muted);text-decoration:none;font-size:13px;padding:6px 4px}.lang a.on{color:var(--ink);font-weight:700}
-.hero{color:#fff;padding:80px 0 60px;background:linear-gradient(rgba(30,20,12,.45),rgba(30,20,12,.62)),url('/img/skyline-1536.webp') center/cover}
+.hero{color:#fff;text-align:center;padding:84px 0 70px;background:linear-gradient(rgba(30,20,12,.45),rgba(30,20,12,.62)),url('/img/skyline-1536.webp') center/cover}
 @media(max-width:767px){.hero{background-image:linear-gradient(rgba(30,20,12,.45),rgba(30,20,12,.62)),url('/img/skyline-768.webp')}}
-.hero h1{font-size:42px;max-width:22ch;margin:0 0 .3em}.hero .byline{color:#f1e6d8}
+.hero h1{font-size:42px;max-width:24ch;margin:.15em auto .3em}.hero .byline{color:#f1e6d8}
 .herocard{margin:.6em 0}.herometa{font-size:15px;color:#f6ecdf;margin:.4em 0 1em}.hero audio{max-width:100%;width:340px;height:40px}
 .arthero{background:var(--soft);border-bottom:1px solid var(--line);padding:30px 0 26px}
 .arthero h1{font-size:36px;margin:.2em 0 .25em}
@@ -83,6 +83,43 @@ footer a{color:#e9dfd2;display:block;text-decoration:none;font-size:14px;padding
 #bokun-widgets-root{position:fixed!important;top:0!important;left:0!important;width:0!important;height:0!important;overflow:visible!important;z-index:2147483000!important}
 .bokun-widgets-cart-wrapper{position:fixed!important;top:auto!important;left:auto!important;right:16px!important;bottom:16px!important;margin:0!important;z-index:2147483000!important}
 @media(max-width:640px){.brand span{display:none}.hero h1{font-size:30px}.arthero h1{font-size:28px}.hbtns .btn,.herocard .btn{width:100%;text-align:center}.tbcard{flex-direction:column}.lang a{padding:6px 2px}.brand{font-size:16px}}
+
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.85);box-shadow:none}
+button.btn{font:inherit;font-weight:600;cursor:pointer}
+.hero .rating{display:inline-block;font-size:14px;background:rgba(255,255,255,.16);padding:5px 13px;border-radius:20px}
+.hsub{font-size:20px;max-width:44ch;margin:0 auto 1.1em;color:#f6ecdf}
+.hbtns2 .btn{margin:6px}
+.preview{max-width:760px;margin:0 auto;padding:28px 20px;text-align:center;border-bottom:1px solid var(--line)}
+.preview h2{margin:0 0 6px}.preview p{margin:0 0 14px;color:var(--muted)}.preview audio{width:100%;max-width:520px}
+section.land{padding:46px 0;border-bottom:1px solid var(--line)}section.land h2{margin-top:0}section.alt{background:var(--soft)}
+.center{text-align:center}.lead{font-size:19px;max-width:62ch;margin:0 auto 1em;color:#4a3d33}
+.hl{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:8px 0 0}
+.hl div{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--muted);background:var(--soft);border:1px solid var(--line);border-radius:24px;padding:8px 14px}
+.hl svg,.features svg{color:var(--brand);flex:0 0 auto}
+.product-card{border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 10px 34px rgba(0,0,0,.08);display:grid;grid-template-columns:1fr 1fr;max-width:900px;margin:28px auto;background:#fff;text-align:left}
+.product-card .pc-img{width:100%;height:100%;min-height:300px;object-fit:cover;object-position:18% center}
+.pc-body{padding:24px}.pc-rating{font-size:14px;color:var(--muted)}.pc-rating b{color:var(--ink)}
+.product-card h3{font-size:22px;margin:.4em 0 .3em}
+.badge{display:inline-block;background:#eef6ee;color:#2c7a2c;font-size:12px;font-weight:700;padding:3px 9px;border-radius:20px;margin-left:8px;vertical-align:middle}
+.pc-price{font-size:26px;font-weight:800;margin:.2em 0 .5em}.pc-price small{font-size:14px;font-weight:500;color:var(--muted)}
+.features{list-style:none;padding:0!important;margin:0 0 16px}
+.features li{display:flex;align-items:center;gap:10px;padding:7px 0;font-size:15px;border-bottom:1px dashed var(--line)}.features li:last-child{border-bottom:0}
+.pc-btns{display:flex;gap:10px;flex-wrap:wrap}.pc-btns .btn{margin:0;flex:1;text-align:center}
+.prose .product-card{margin:1.8em 0}.prose .product-card .pc-img{border-radius:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:20px}
+.stop{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}.stop img{aspect-ratio:3/2;object-fit:cover;width:100%}
+.s-body{padding:12px 16px}.s-body h3{margin:.2em 0}.s-body p{margin:.3em 0;font-size:15px;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:20px;counter-reset:s}
+.step{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:20px}.step h3{margin:.2em 0}
+.step::before{counter-increment:s;content:counter(s);display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;background:var(--brand);color:#fff;border-radius:50%;font-weight:700}
+.partners{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:18px}
+.partner{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}.partner img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.p-body{padding:14px 16px}.plabel{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:var(--brand)}.p-body h3{margin:.2em 0}.p-body .meta{font-size:14px;color:var(--muted);margin-bottom:8px}
+.tours{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:18px}.tour{border:1px solid var(--line);border-radius:12px;padding:16px}.tour h3{margin:0}.tour .meta{font-size:13px;color:var(--muted);margin:.2em 0 .5em}
+.authorbox{display:flex;gap:22px;align-items:flex-start}.authorbox img{width:104px;height:104px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.final{background:linear-gradient(135deg,#a4572f,#7a3f20);color:#fff;text-align:center;padding:56px 0}
+.final h2{color:#fff;margin-top:0}.final p{color:#f6e9dd;max-width:46ch;margin:0 auto 1em}.final .btn{background:#fff;color:var(--brand-d)}
+@media(max-width:760px){.product-card{grid-template-columns:1fr}.product-card .pc-img{min-height:0;max-height:260px}.authorbox{flex-direction:column;align-items:center;text-align:center}.hero{padding:56px 0 48px}.hsub{font-size:17px}.hbtns2 .btn{width:100%;margin:5px 0}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://sangimignanoguide.com/ru/#article", "headline": "Сан-Джиминьяно: полный путеводитель для самостоятельной поездки", "description": "Как посетить Сан-Джиминьяно самостоятельно: билеты и San Gimignano Pass, когда приезжать, сколько времени нужно и аудиопрогулка по городу башен.", "inLanguage": "ru", "url": "https://sangimignanoguide.com/ru/", "mainEntityOfPage": "https://sangimignanoguide.com/ru/", "image": "https://sangimignanoguide.com/img/skyline-1536.webp", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Person", "name": "Eugene", "worksFor": {"@type": "Organization", "name": "TouringBee"}}, "publisher": {"@type": "Organization", "name": "TouringBee", "url": "https://touringbee.com/", "logo": {"@type": "ImageObject", "url": "https://sangimignanoguide.com/favicon-180.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://sangimignanoguide.com/ru/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Стоит ли ехать в Сан-Джиминьяно?", "acceptedAnswer": {"@type": "Answer", "text": "Да, если правильно выбрать время. Город маленький и очень популярный, днём бывает тесно, но раннее утро, вечер и тихая северная часть — одни из самых атмосферных мест Тосканы."}}, {"@type": "Question", "name": "Сколько времени нужно на Сан-Джиминьяно?", "acceptedAnswer": {"@type": "Answer", "text": "Три-четыре часа хватит на главные улицы, собор, ратушу и башню. День или ночёвка — чтобы увидеть тихие окраины и город после отъезда туристов."}}, {"@type": "Question", "name": "Нужен ли билет, чтобы войти в Сан-Джиминьяно?", "acceptedAnswer": {"@type": "Answer", "text": "Нет, гулять по городу бесплатно. Билет нужен в собор, городские музеи и на Торре-Гросса; San Gimignano Pass покрывает всё (€15 для взрослых в 2026 году)."}}, {"@type": "Question", "name": "Можно ли подняться на башни?", "acceptedAnswer": {"@type": "Answer", "text": "На одну — Торре-Гросса высотой 54 метра. Вход через Палаццо Комунале, подъём входит в San Gimignano Pass."}}, {"@type": "Question", "name": "Можно ли доехать без машины?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Автобусом или поездом до Поджибонси, затем автобус 130 до ворот города. Из Флоренции дорога занимает около полутора часов."}}, {"@type": "Question", "name": "Есть ли аудиогид по Сан-Джиминьяно?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Аудиопрогулка TouringBee — гид в телефоне с GPS и офлайн-картой, на семи языках, включая русский, за €9,99. Кроме того, в билет в собор входит собственный аудиогид по интерьеру."}}, {"@type": "Question", "name": "Чем знаменит Сан-Джиминьяно?", "acceptedAnswer": {"@type": "Answer", "text": "Средневековыми башнями (сохранились 14 из 72), расписанным собором, видом с Торре-Гросса и вином Верначча-ди-Сан-Джиминьяно — первым итальянским вином со статусом DOC."}}]}, {"@type": "Product", "name": "Аудиопрогулка по Сан-Джиминьяно", "description": "Наша аудиопрогулка начинается у ворот Порта-Сан-Джованни и заканчивается у руин крепости Рокка: 15 точек вдоль стен, мимо башен, Палаццо Комунале и собора, с GPS и примерно часом рассказов, которые вы включаете сами. После загрузки карта, GPS и аудио работают офлайн. Входные билеты не включены.", "image": "https://sangimignanoguide.com/img/hill-olives-1024.webp", "sku": "tuscanyt1", "brand": {"@type": "Brand", "name": "TouringBee"}, "offers": {"@type": "Offer", "price": "9.99", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://sangimignanoguide.com/ru/"}}]}</script>
 </head>
@@ -103,15 +140,34 @@ footer a{color:#e9dfd2;display:block;text-decoration:none;font-size:14px;padding
 </div></header>
 <main>
 <div class="hero"><div class="wrap">
+<div class="rating">★ 4,6 в App Store · аудиопрогулка в своём темпе</div>
 <h1>Сан-Джиминьяно: полный путеводитель для самостоятельной поездки</h1>
-<p class="byline">Евгений, TouringBee · обновлено в декабре 2026</p>
-<div class="herocard"><a class="btn bokunButton" href="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341?lang=ru" data-src="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341?partialView=1&amp;lang=ru">Купить аудиогид — €9,99</a>
-<a class="btn dark" href="https://www.tiqets.com/ru/san-gimignano-attractions-c104921/tickets-for-san-gimignano-pass-p974610/?partner=touringbee_limited-180893&amp;tq_campaign=sangimignanoguide" target="_blank" rel="noopener sponsored">Билеты San Gimignano Pass</a></div>
-<p class="herometa">€9,99 · 15 точек · ~1 ч аудио · есть на русском</p>
-<audio controls preload="none" src="/audio/tuscanyt1_ru_intro.mp3" aria-label="Послушать фрагмент"></audio>
+<p class="hsub">Билеты, когда ехать и как всё успеть — плюс аудиопрогулка по самому городу.</p>
+<div class="hbtns2">
+<a class="btn dark" href="#inside">Что внутри</a>
+<a class="btn bokunButton" href="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341?lang=ru" data-src="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341?partialView=1&amp;lang=ru">Купить аудиогид</a>
+<a class="btn ghost" href="#preview" onclick="var a=document.getElementById('pv-audio');if(a){a.play();}">Послушать фрагмент</a>
+<a class="btn dark" href="https://www.tiqets.com/ru/san-gimignano-attractions-c104921/tickets-for-san-gimignano-pass-p974610/?partner=touringbee_limited-180893&amp;tq_campaign=sangimignanoguide" target="_blank" rel="noopener sponsored">Купить San Gimignano Pass</a>
+</div></div></div>
+<div id="preview" class="preview"><h2>Послушайте гид до поездки</h2><p>30 секунд — тот же голос, что проведёт вас от Порта-Сан-Джованни до Рокки.</p><audio id="pv-audio" controls preload="none" src="/audio/tuscanyt1_ru_intro.mp3"></audio></div>
+<section id="inside" class="land"><div class="wrap center">
+<h2>Что это за прогулка?</h2>
+<p class="lead">Самостоятельная аудиоэкскурсия в телефоне. Офлайн-карта с GPS показывает, где вы, а каждый рассказ вы включаете сами, когда дошли до места, — так что смотрите на башни, а не в экран. Платите один раз, слушаете офлайн, доступ на год.</p>
+<div class="hl"><div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> GPS-карта</div><div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 2l20 20"/><path d="M5 12.5a11 11 0 0 1 14 0"/><path d="M8.5 16a6 6 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/></svg> 100% офлайн</div><div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg> На русском</div><div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 15 точек · ~1 ч аудио</div><div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="7" y="3" width="10" height="18" rx="2"/><line x1="11" y1="18" x2="13" y2="18"/></svg> iOS и Android</div></div>
+<div class="product-card" id="product">
+<img class="pc-img" width="1024" height="676" loading="lazy" decoding="async" src="/img/product-app-1024.webp" alt="Аудиогид по Сан-Джиминьяно в приложении TouringBee">
+<div class="pc-body">
+<div class="pc-rating"><b>★ 4,6 в App Store</b> · Приложение TouringBee · iOS и Android</div>
+<h3>Аудиогид по Сан-Джиминьяно<span class="badge">Мгновенный доступ</span></h3>
+<div class="pc-price">€9,99 <small>· доступ на год, без подписки</small></div>
+<ul class="features"><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 2l20 20"/><path d="M5 12.5a11 11 0 0 1 14 0"/><path d="M8.5 16a6 6 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/></svg> 100% офлайн — без Wi-Fi и мобильного интернета</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> Офлайн-карта с GPS — каждый рассказ вы включаете сами на месте</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h7a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h7"/></svg> 15 точек от ворот Порта-Сан-Джованни до крепости Рокка</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg> Есть на русском и ещё 6 языках</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="7" y="3" width="10" height="18" rx="2"/><line x1="11" y1="18" x2="13" y2="18"/></svg> Работает на iOS и Android</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Около часа аудио — сам визит занимает больше</li></ul>
+<div class="pc-btns"><a class="btn bokunButton" href="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341?lang=ru" data-src="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341?partialView=1&amp;lang=ru">Купить аудиогид</a><button type="button" class="btn outline" onclick="var a=document.getElementById('home-audio');a.paused?a.play():a.pause();">Послушать фрагмент</button></div>
+<audio id="home-audio" preload="none" src="/audio/tuscanyt1_ru_intro.mp3"></audio>
 </div></div>
-<div class="wrap prose">
-<details class="toc"><summary>Содержание</summary><ol><li><a href="#san-dzhiminyano-v-cifrah">Сан-Джиминьяно в цифрах</a></li><li><a href="#pochemu-stoit-ehat">Почему стоит ехать</a></li><li><a href="#chto-posmotret">Что посмотреть</a></li><li><a href="#bilety-chto-deystvitelno-nuzhno-kupit">Билеты: что действительно нужно купить</a></li><li><a href="#skolko-vremeni-zakladyvat">Сколько времени закладывать</a></li><li><a href="#kogda-ehat">Когда ехать</a></li><li><a href="#samostoyatelno-ili-s-gidom">Самостоятельно или с гидом</a></li><li><a href="#audioprogulka-touringbee-po-san-dzhiminyano">Аудиопрогулка TouringBee по Сан-Джиминьяно</a></li><li><a href="#kak-dobratsya">Как добраться</a></li><li><a href="#gde-ostanovitsya">Где остановиться</a></li><li><a href="#prakticheskie-sovety">Практические советы</a></li><li><a href="#chastye-oshibki">Частые ошибки</a></li><li><a href="#voprosy-i-otvety">Вопросы и ответы</a></li><li><a href="#chitayte-takzhe">Читайте также</a></li><li><a href="#pered-poezdkoy">Перед поездкой</a></li></ol></details>
+
+</div></section>
+<section class="land"><div class="wrap prose">
+<details class="toc"><summary>Содержание</summary><ol><li><a href="#san-dzhiminyano-v-cifrah">Сан-Джиминьяно в цифрах</a></li><li><a href="#pochemu-stoit-ehat">Почему стоит ехать</a></li><li><a href="#chto-posmotret">Что посмотреть</a></li><li><a href="#bilety-chto-deystvitelno-nuzhno-kupit">Билеты: что действительно нужно купить</a></li><li><a href="#skolko-vremeni-zakladyvat">Сколько времени закладывать</a></li><li><a href="#kogda-ehat">Когда ехать</a></li><li><a href="#samostoyatelno-ili-s-gidom">Самостоятельно или с гидом</a></li><li><a href="#kak-dobratsya">Как добраться</a></li><li><a href="#gde-ostanovitsya">Где остановиться</a></li><li><a href="#prakticheskie-sovety">Практические советы</a></li><li><a href="#chastye-oshibki">Частые ошибки</a></li><li><a href="#voprosy-i-otvety">Вопросы и ответы</a></li><li><a href="#chitayte-takzhe">Читайте также</a></li><li><a href="#pered-poezdkoy">Перед поездкой</a></li></ol></details>
 <div class="quick"><p><strong>Коротко:</strong> Сан-Джиминьяно — тосканский город на холме в часе езды от Флоренции и в 40 минутах от Сиены. Он знаменит средневековыми башнями: из 72 сохранились 14. Старый город можно обойти за утро, на самую высокую башню подняться по San Gimignano Pass (€15 для взрослых в 2026 году), а по тому же билету посмотреть расписанный фресками собор. Главный совет: приезжайте рано или оставайтесь допоздна. Основной поток туристов приходит к середине утра и уезжает до ужина.</p></div>
 <p>Этот путеводитель — для тех, кто едет сам и хочет увидеть город, а не пробежать его за полтора часа с автобусной группой. Здесь собрано главное: что смотреть, за что платить, когда приезжать, сколько закладывать времени и как добраться. По каждому вопросу есть отдельная подробная страница.</p>
 <p>Сан-Джиминьяно маленький, и в этом весь подвох. Исторический центр занимает около 14 гектаров, поэтому все гуляют по одним и тем же двум улицам в одно и то же время. Если знать, куда и когда с них свернуть, город становится совсем другим.</p>
@@ -397,20 +453,6 @@ footer a{color:#e9dfd2;display:block;text-decoration:none;font-size:14px;padding
 <p>Автобусный тур удобен, если времени мало и нет машины: он решает и вопрос дороги. Живой гид — лучший выбор для тех, кто любит задавать вопросы. Аудиогид — для тех, кому нужны истории без расписания. Честное сравнение всех трёх вариантов, включая случаи, когда мы сами не выбрали бы свой продукт, — на странице <a href="/ru/san-gimignano-guided-vs-self-guided-tour/">с гидом или самостоятельно</a>.</p>
 <p>Если хочется организованной поездки, на GetYourGuide есть <a href="https://www.getyourguide.com/san-gimignano-l527/?partner_id=0M4BUCG&amp;utm_medium=travel_agent" target="_blank" rel="noopener sponsored">туры и однодневные поездки в Сан-Джиминьяно</a>, многие вместе с Сиеной и обедом на винодельне.</p>
 
-<h2 id="audioprogulka-touringbee-po-san-dzhiminyano">Аудиопрогулка TouringBee по Сан-Джиминьяно</h2>
-<p>Мы делали этот гид для тех, кто впервые в городе, у кого час-два и нет желания читать таблички на солнцепёке.</p>
-<ul>
-<li><strong>Маршрут:</strong> от ворот Порта-Сан-Джованни через центр к руинам крепости Рокка: стены, башни, Палаццо Комунале, собор и боковые улочки.</li>
-<li><strong>Точки и аудио:</strong> 15 точек, около часа аудио в сумме. Это длина записей, а не время визита: с остановками, подъёмом на башню и собором закладывайте три-четыре часа.</li>
-<li><strong>Как работает:</strong> GPS-карта в приложении, на каждой точке короткий рассказ, который вы включаете сами, никакой группы.</li>
-<li><strong>Офлайн:</strong> после загрузки карта, GPS и аудио работают без мобильного интернета.</li>
-<li><strong>Языки:</strong> русский, английский, испанский, французский, немецкий, итальянский и польский.</li>
-<li><strong>Цена:</strong> €9,99, один платёж, доступ на год, без подписки.</li>
-<li><strong>Не входит:</strong> входные билеты. Гид подводит к собору и ратуше и рассказывает их историю снаружи; чтобы зайти внутрь, нужен San Gimignano Pass.</li>
-</ul>
-<p class="ctawrap"><a class="btn bokunButton" href="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341?lang=ru" data-src="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341?partialView=1&amp;lang=ru">Купить аудиогид по Сан-Джиминьяно — €9,99</a></p>
-<p>Подробнее о маршруте и о том, как совместить прогулку с Pass, — на странице <a href="/ru/san-gimignano-self-guided-walking-tour/">аудиопрогулка по Сан-Джиминьяно</a>.</p>
-
 <h2 id="kak-dobratsya">Как добраться</h2>
 <p>Железнодорожной станции в Сан-Джиминьяно нет.</p>
 <div class="tablewrap"><table class="cmp">
@@ -464,13 +506,27 @@ footer a{color:#e9dfd2;display:block;text-decoration:none;font-size:14px;padding
 <li><strong>Пропустить Рокку.</strong> Она бесплатная, в нескольких минутах от собора, и вид на башни оттуда один из лучших.</li>
 </ol>
 
-<div class="tbcard" id="product">
-<img src="/img/hill-olives-1024.webp" width="132" height="96" loading="lazy" alt="" class="tbthumb">
-<div><p class="tbh">Гуляете по Сан-Джиминьяно сами?</p>
-<p>Наша аудиопрогулка начинается у ворот Порта-Сан-Джованни и заканчивается у руин крепости Рокка: 15 точек вдоль стен, мимо башен, Палаццо Комунале и собора, с GPS и примерно часом рассказов, которые вы включаете сами. После загрузки карта, GPS и аудио работают офлайн. Входные билеты не включены.</p>
-<p class="tbmeta">€9,99 · 15 точек · ~1 ч аудио · есть на русском</p>
-<a class="btn bokunButton" href="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341?lang=ru" data-src="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341?partialView=1&amp;lang=ru">Купить аудиогид — €9,99</a></div>
-</div>
+
+</div></section>
+<section class="land alt"><div class="wrap">
+<h2>Что вы увидите на прогулке</h2><p>Несколько мест и историй с маршрута — целиком он раскрывается в гиде по ходу прогулки.</p>
+<div class="grid"><div class="stop"><img width="800" height="533" loading="lazy" decoding="async" src="/img/walls-gate-800.webp" alt="Ворота Сан-Джованни"><div class="s-body"><h3>Ворота Сан-Джованни</h3><p>Здесь в город входили паломники по дороге в Рим.</p></div></div><div class="stop"><img width="800" height="533" loading="lazy" decoding="async" src="/img/arch-lane-800.webp" alt="Шафран и купцы"><div class="s-body"><h3>Шафран и купцы</h3><p>Торговля пряностью, которая оплатила целый лес башен.</p></div></div><div class="stop"><img width="800" height="533" loading="lazy" decoding="async" src="/img/piazza-wide-800.webp" alt="Палаццо Комунале и Торре-Гросса"><div class="s-body"><h3>Палаццо Комунале и Торре-Гросса</h3><p>Ратуша, построившая самую высокую башню — и установившая предел.</p></div></div><div class="stop"><img width="800" height="533" loading="lazy" decoding="async" src="/img/piazza-duomo-towers-1024.webp" alt="Башни Сальвуччи"><div class="s-body"><h3>Башни Сальвуччи</h3><p>Две башни, одна семья и соперничество за ними.</p></div></div><div class="stop"><img width="800" height="533" loading="lazy" decoding="async" src="/img/vineyard-towers-800.webp" alt="Виноградники"><div class="s-body"><h3>Виноградники</h3><p>Верначча, первое вино Италии со статусом DOC, растёт прямо под стенами.</p></div></div><div class="stop"><img width="800" height="533" loading="lazy" decoding="async" src="/img/skyline-768.webp" alt="Рокка-ди-Монтестаффоли"><div class="s-body"><h3>Рокка-ди-Монтестаффоли</h3><p>Старая крепость, где заканчивается прогулка, — и башни перед вами.</p></div></div></div>
+</div></section>
+<section id="how" class="land"><div class="wrap">
+<h2>Как работает аудиогид</h2>
+<div class="steps"><div class="step"><h3>Купите гид</h3><p>Один платёж, доступ сразу. Без подписки.</p></div><div class="step"><h3>Скачайте приложение</h3><p>Установите TouringBee на iOS или Android и загрузите тур по Wi-Fi.</p></div><div class="step"><h3>Начните у ворот</h3><p>Откройте гид у Порта-Сан-Джованни, идите по офлайн-карте и включайте рассказы сами.</p></div><div class="step"><h3>Пауза в любой момент</h3><p>Свой темп: зайдите в собор или на башню и продолжайте с того же места.</p></div></div>
+<p class="center" style="margin-top:22px"><a class="btn bokunButton" href="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341?lang=ru" data-src="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341?partialView=1&amp;lang=ru">Купить аудиогид</a></p>
+</div></section>
+<section class="land alt"><div class="wrap">
+<h2>Билеты и экскурсии</h2><p>Хотите зайти внутрь или предпочитаете живого гида? Вот партнёры, которыми мы пользуемся сами.</p>
+<p class="disc">Часть ссылок на странице партнёрские: если вы бронируете по ним, мы можем получить комиссию без доплаты с вашей стороны. Наш аудиогид продаётся напрямую.</p>
+<div class="partners"><div class="partner"><img width="800" height="533" loading="lazy" src="/img/piazza-wide-800.webp" alt=""><div class="p-body"><div class="plabel">Tiqets</div><h3>San Gimignano Pass</h3><div class="meta">Собор, Торре-Гросса и городские музеи · билет в телефоне</div><a class="btn" href="https://www.tiqets.com/ru/san-gimignano-attractions-c104921/tickets-for-san-gimignano-pass-p974610/?partner=touringbee_limited-180893&amp;tq_campaign=sangimignanoguide" target="_blank" rel="noopener sponsored">Купить на Tiqets →</a></div></div><div class="partner"><img width="800" height="533" loading="lazy" src="/img/vineyard-towers-800.webp" alt=""><div class="p-body"><div class="plabel">GetYourGuide</div><h3>Экскурсии и поездки</h3><div class="meta">Пешие экскурсии, дегустации, поездки из Флоренции и Сиены</div><a class="btn" href="https://www.getyourguide.com/san-gimignano-l527/?partner_id=0M4BUCG&amp;utm_medium=travel_agent" target="_blank" rel="noopener sponsored">Смотреть на GetYourGuide →</a></div></div><div class="partner"><img width="800" height="533" loading="lazy" src="/img/hill-olives-1024.webp" alt=""><div class="p-body"><div class="plabel">Booking.com</div><h3>Отели в Сан-Джиминьяно</h3><div class="meta">Внутри стен или среди виноградников</div><a class="btn" href="https://www.booking.com/searchresults.ru.html?ss=San+Gimignano&amp;aid=1437498" target="_blank" rel="noopener sponsored">Смотреть отели →</a></div></div></div>
+</div></section>
+<section class="land"><div class="wrap">
+<h2>Другие аудиогиды по Тоскане</h2>
+<div class="tours"><div class="tour"><h3>Флоренция</h3><div class="meta">Пешая аудиопрогулка · офлайн</div><a href="https://touringbee.com/ru/product/progulka-po-florencii/?wpam_id=40&amp;utm_source=sangimignanoguide&amp;utm_medium=referral&amp;utm_campaign=crosssell&amp;utm_content=флоренция" target="_blank" rel="noopener">Подробнее →</a></div><div class="tour"><h3>Пиза</h3><div class="meta">Пешая аудиопрогулка · офлайн</div><a href="https://touringbee.com/ru/product/peshehodnaya-ekskursiya-po-pize-toskana/?wpam_id=40&amp;utm_source=sangimignanoguide&amp;utm_medium=referral&amp;utm_campaign=crosssell&amp;utm_content=пиза" target="_blank" rel="noopener">Подробнее →</a></div></div>
+</div></section>
+<section class="land"><div class="wrap prose">
 <h2 id="voprosy-i-otvety">Вопросы и ответы</h2>
 <details class="faq"><summary>Стоит ли ехать в Сан-Джиминьяно?</summary><p>Да, если правильно выбрать время. Город маленький и очень популярный, днём бывает тесно, но раннее утро, вечер и тихая северная часть — одни из самых атмосферных мест Тосканы.</p></details>
 <details class="faq"><summary>Сколько времени нужно на Сан-Джиминьяно?</summary><p>Три-четыре часа хватит на главные улицы, собор, ратушу и башню. День или ночёвка — чтобы увидеть тихие окраины и город после отъезда туристов.</p></details>
@@ -494,8 +550,15 @@ footer a{color:#e9dfd2;display:block;text-decoration:none;font-size:14px;padding
 <h2 id="pered-poezdkoy">Перед поездкой</h2>
 <p>Сан-Джиминьяно щедр к тем, кто даёт ему чуть больше времени, чем автобусное расписание. Приезжайте раньше толпы или оставайтесь после неё, пройдите на одну улицу дальше остальных и поднимитесь на башню, если колени не против. А когда будете стоять на Пьяцца-делла-Чистерна и думать, зачем маленькому городку понадобился такой силуэт, — самое время нажать play.</p>
 <p class="ctawrap"><a class="btn bokunButton" href="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341?lang=ru" data-src="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341?partialView=1&amp;lang=ru">Начать аудиопрогулку по Сан-Джиминьяно — €9,99</a></p>
-<p class="disc">Часть ссылок на странице партнёрские: если вы бронируете по ним, мы можем получить комиссию без доплаты с вашей стороны. Наш аудиогид продаётся напрямую.</p>
-</div>
+</div></section>
+<section class="land"><div class="wrap prose">
+<h2>Об авторе</h2>
+<div class="authorbox"><img src="/img/author-eugene.webp" width="104" height="104" loading="lazy" alt="Eugene"><div><p>Путеводитель написал <strong>Евгений</strong> — основатель TouringBee и сети туристических сайтов paris10.travel. До того как создать аудиогиды TouringBee, в том числе прогулку по Сан-Джиминьяно, он работал гидом.</p><p>Все цены, часы работы и расписания на сайте сверены с официальными сайтами музеев, собора и города, с указанием сезона проверки. Задача простая: чтобы вы чувствовали себя увереннее и были лучше готовы к поездке — а если захотите всю историю на месте, прошли её вместе с приложением.</p></div></div>
+</div></section>
+<section class="final"><div class="wrap">
+<h2>Пройдите Сан-Джиминьяно с историями в наушниках</h2><p>Башни, семьи, которые их строили, и истории, которых нет на табличках.</p>
+<a class="btn bokunButton" href="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341?lang=ru" data-src="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341?partialView=1&amp;lang=ru">Купить аудиогид — €9,99</a>
+</div></section>
 </main>
 <footer><div class="wrap"><div class="fcols">
 <div><div class="fbrand">San Gimignano<span>Guide</span></div><p class="small">A TouringBee project</p></div>

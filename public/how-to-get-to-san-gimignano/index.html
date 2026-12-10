@@ -45,9 +45,9 @@ details.menu summary::-webkit-details-marker{display:none}
 .dropdown a{display:block;padding:8px 10px;text-decoration:none;color:var(--ink);font-size:15px;border-radius:8px}.dropdown a:hover{background:var(--soft)}
 .dropdown a.all{color:var(--brand-d);font-weight:600}
 .lang a{color:var(--muted);text-decoration:none;font-size:13px;padding:6px 4px}.lang a.on{color:var(--ink);font-weight:700}
-.hero{color:#fff;padding:80px 0 60px;background:linear-gradient(rgba(30,20,12,.45),rgba(30,20,12,.62)),url('/img/skyline-1536.webp') center/cover}
+.hero{color:#fff;text-align:center;padding:84px 0 70px;background:linear-gradient(rgba(30,20,12,.45),rgba(30,20,12,.62)),url('/img/skyline-1536.webp') center/cover}
 @media(max-width:767px){.hero{background-image:linear-gradient(rgba(30,20,12,.45),rgba(30,20,12,.62)),url('/img/skyline-768.webp')}}
-.hero h1{font-size:42px;max-width:22ch;margin:0 0 .3em}.hero .byline{color:#f1e6d8}
+.hero h1{font-size:42px;max-width:24ch;margin:.15em auto .3em}.hero .byline{color:#f1e6d8}
 .herocard{margin:.6em 0}.herometa{font-size:15px;color:#f6ecdf;margin:.4em 0 1em}.hero audio{max-width:100%;width:340px;height:40px}
 .arthero{background:var(--soft);border-bottom:1px solid var(--line);padding:30px 0 26px}
 .arthero h1{font-size:36px;margin:.2em 0 .25em}
@@ -83,6 +83,43 @@ footer a{color:#e9dfd2;display:block;text-decoration:none;font-size:14px;padding
 #bokun-widgets-root{position:fixed!important;top:0!important;left:0!important;width:0!important;height:0!important;overflow:visible!important;z-index:2147483000!important}
 .bokun-widgets-cart-wrapper{position:fixed!important;top:auto!important;left:auto!important;right:16px!important;bottom:16px!important;margin:0!important;z-index:2147483000!important}
 @media(max-width:640px){.brand span{display:none}.hero h1{font-size:30px}.arthero h1{font-size:28px}.hbtns .btn,.herocard .btn{width:100%;text-align:center}.tbcard{flex-direction:column}.lang a{padding:6px 2px}.brand{font-size:16px}}
+
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.85);box-shadow:none}
+button.btn{font:inherit;font-weight:600;cursor:pointer}
+.hero .rating{display:inline-block;font-size:14px;background:rgba(255,255,255,.16);padding:5px 13px;border-radius:20px}
+.hsub{font-size:20px;max-width:44ch;margin:0 auto 1.1em;color:#f6ecdf}
+.hbtns2 .btn{margin:6px}
+.preview{max-width:760px;margin:0 auto;padding:28px 20px;text-align:center;border-bottom:1px solid var(--line)}
+.preview h2{margin:0 0 6px}.preview p{margin:0 0 14px;color:var(--muted)}.preview audio{width:100%;max-width:520px}
+section.land{padding:46px 0;border-bottom:1px solid var(--line)}section.land h2{margin-top:0}section.alt{background:var(--soft)}
+.center{text-align:center}.lead{font-size:19px;max-width:62ch;margin:0 auto 1em;color:#4a3d33}
+.hl{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:8px 0 0}
+.hl div{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--muted);background:var(--soft);border:1px solid var(--line);border-radius:24px;padding:8px 14px}
+.hl svg,.features svg{color:var(--brand);flex:0 0 auto}
+.product-card{border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 10px 34px rgba(0,0,0,.08);display:grid;grid-template-columns:1fr 1fr;max-width:900px;margin:28px auto;background:#fff;text-align:left}
+.product-card .pc-img{width:100%;height:100%;min-height:300px;object-fit:cover;object-position:18% center}
+.pc-body{padding:24px}.pc-rating{font-size:14px;color:var(--muted)}.pc-rating b{color:var(--ink)}
+.product-card h3{font-size:22px;margin:.4em 0 .3em}
+.badge{display:inline-block;background:#eef6ee;color:#2c7a2c;font-size:12px;font-weight:700;padding:3px 9px;border-radius:20px;margin-left:8px;vertical-align:middle}
+.pc-price{font-size:26px;font-weight:800;margin:.2em 0 .5em}.pc-price small{font-size:14px;font-weight:500;color:var(--muted)}
+.features{list-style:none;padding:0!important;margin:0 0 16px}
+.features li{display:flex;align-items:center;gap:10px;padding:7px 0;font-size:15px;border-bottom:1px dashed var(--line)}.features li:last-child{border-bottom:0}
+.pc-btns{display:flex;gap:10px;flex-wrap:wrap}.pc-btns .btn{margin:0;flex:1;text-align:center}
+.prose .product-card{margin:1.8em 0}.prose .product-card .pc-img{border-radius:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:20px}
+.stop{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}.stop img{aspect-ratio:3/2;object-fit:cover;width:100%}
+.s-body{padding:12px 16px}.s-body h3{margin:.2em 0}.s-body p{margin:.3em 0;font-size:15px;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:20px;counter-reset:s}
+.step{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:20px}.step h3{margin:.2em 0}
+.step::before{counter-increment:s;content:counter(s);display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;background:var(--brand);color:#fff;border-radius:50%;font-weight:700}
+.partners{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:18px}
+.partner{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}.partner img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.p-body{padding:14px 16px}.plabel{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:var(--brand)}.p-body h3{margin:.2em 0}.p-body .meta{font-size:14px;color:var(--muted);margin-bottom:8px}
+.tours{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:18px}.tour{border:1px solid var(--line);border-radius:12px;padding:16px}.tour h3{margin:0}.tour .meta{font-size:13px;color:var(--muted);margin:.2em 0 .5em}
+.authorbox{display:flex;gap:22px;align-items:flex-start}.authorbox img{width:104px;height:104px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.final{background:linear-gradient(135deg,#a4572f,#7a3f20);color:#fff;text-align:center;padding:56px 0}
+.final h2{color:#fff;margin-top:0}.final p{color:#f6e9dd;max-width:46ch;margin:0 auto 1em}.final .btn{background:#fff;color:var(--brand-d)}
+@media(max-width:760px){.product-card{grid-template-columns:1fr}.product-card .pc-img{min-height:0;max-height:260px}.authorbox{flex-direction:column;align-items:center;text-align:center}.hero{padding:56px 0 48px}.hsub{font-size:17px}.hbtns2 .btn{width:100%;margin:5px 0}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://sangimignanoguide.com/how-to-get-to-san-gimignano/#article", "headline": "How to Get to San Gimignano from Florence, Siena and Pisa", "description": "How to get to San Gimignano from Florence, Siena and Pisa by bus, train or car. Where to change in Poggibonsi, where to park (P1–P4) and how to avoid ZTL fines.", "inLanguage": "en", "url": "https://sangimignanoguide.com/how-to-get-to-san-gimignano/", "mainEntityOfPage": "https://sangimignanoguide.com/how-to-get-to-san-gimignano/", "image": "https://sangimignanoguide.com/img/skyline-1536.webp", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Person", "name": "Eugene", "worksFor": {"@type": "Organization", "name": "TouringBee"}}, "publisher": {"@type": "Organization", "name": "TouringBee", "url": "https://touringbee.com/", "logo": {"@type": "ImageObject", "url": "https://sangimignanoguide.com/favicon-180.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sangimignanoguide.com/"}, {"@type": "ListItem", "position": 2, "name": "How to Get to San Gimignano from Florence, Siena and Pisa", "item": "https://sangimignanoguide.com/how-to-get-to-san-gimignano/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there a train station in San Gimignano?", "acceptedAnswer": {"@type": "Answer", "text": "No. The nearest station is Poggibonsi–San Gimignano, about 12 km away, connected by bus 130."}}, {"@type": "Question", "name": "Is there a direct bus from Florence to San Gimignano?", "acceptedAnswer": {"@type": "Answer", "text": "No. Take bus 131 to Poggibonsi and change to bus 130. The whole trip takes about 1.5 hours."}}, {"@type": "Question", "name": "How long does it take to get from Florence to San Gimignano?", "acceptedAnswer": {"@type": "Answer", "text": "About an hour by car, or about 1.5 hours by bus or train via Poggibonsi."}}, {"@type": "Question", "name": "Where do you park in San Gimignano?", "acceptedAnswer": {"@type": "Answer", "text": "In one of the four car parks outside the walls: P1 Giubileo and P2 Montemaggio on the south side, P3 and P4 Bagnaia on the north side."}}, {"@type": "Question", "name": "Can you drive into San Gimignano?", "acceptedAnswer": {"@type": "Answer", "text": "No, unless you have authorisation. The historic centre is a camera-controlled limited-traffic zone. Hotel guests should ask their hotel to register their number plate."}}, {"@type": "Question", "name": "Can you visit San Gimignano and Siena in one day?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, especially by car. By public transport it is possible but tight, because both routes go through Poggibonsi."}}, {"@type": "Question", "name": "Where does bus 130 stop in San Gimignano?", "acceptedAnswer": {"@type": "Answer", "text": "Near Porta San Giovanni, the southern gate, and at stops around the walls. Porta San Giovanni is the natural place to start a visit."}}]}]}</script>
 </head>
@@ -116,6 +153,16 @@ footer a{color:#e9dfd2;display:block;text-decoration:none;font-size:14px;padding
 <p>This page covers every practical way to get there: public transport from Florence, Siena and Pisa, driving and parking, the limited-traffic zone, and organised day trips. The bus and the car parks both leave you near Porta San Giovanni, which is also where our <a target="_blank" rel="noopener" class="bokunButton inlinebuy" href="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341" data-src="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341?partialView=1">San Gimignano audio walk</a> begins, so you can start the moment you arrive. For everything else about the trip, see our <a href="/">complete guide to San Gimignano</a>.</p>
 <p><em>Routes and rules checked in December 2026. Timetables change seasonally; check the operator's site before you travel.</em></p>
 
+<div class="product-card" id="product">
+<img class="pc-img" width="1024" height="676" loading="lazy" decoding="async" src="/img/product-app-1024.webp" alt="San Gimignano self-guided audio tour in the TouringBee app">
+<div class="pc-body">
+<div class="pc-rating"><b>★ 4.6 App Store</b> · TouringBee app · iOS & Android</div>
+<h3>San Gimignano Self-Guided Audio Tour<span class="badge">Instant access</span></h3>
+<div class="pc-price">€9.99 <small>· 1 year access, no subscription</small></div>
+<ul class="features"><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 2l20 20"/><path d="M5 12.5a11 11 0 0 1 14 0"/><path d="M8.5 16a6 6 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/></svg> 100% offline — no Wi-Fi or data needed</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> Offline GPS map — you start each story yourself at the spot</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h7a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h7"/></svg> 15 stops, from Porta San Giovanni to the Rocca fortress</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg> 7 languages: EN, ES, FR, DE, IT, PL, RU</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="7" y="3" width="10" height="18" rx="2"/><line x1="11" y1="18" x2="13" y2="18"/></svg> Works on iOS & Android</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> About 1 hour of audio — the visit itself takes longer</li></ul>
+<div class="pc-btns"><a class="btn bokunButton" href="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341" data-src="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341?partialView=1">Buy the Audio Guide</a><button type="button" class="btn outline" onclick="var a=document.getElementById('pc-audio');a.paused?a.play():a.pause();">Listen to Demo</button></div>
+<audio id="pc-audio" preload="none" src="/audio/tuscanyt1_en_intro.mp3"></audio>
+</div></div>
 <h2 id="at-a-glance">At a glance</h2>
 <div class="tablewrap"><table class="cmp">
 <thead>
@@ -372,13 +419,6 @@ footer a{color:#e9dfd2;display:block;text-decoration:none;font-size:14px;padding
 <li><strong>Missing the last bus.</strong> Evening services are limited, so plan the return before you start.</li>
 </ol>
 
-<div class="tbcard" id="product">
-<img src="/img/hill-olives-1024.webp" width="132" height="96" loading="lazy" alt="" class="tbthumb">
-<div><p class="tbh">Walking San Gimignano on your own?</p>
-<p>Our self-guided audio walk starts at Porta San Giovanni and ends at the ruins of the Rocca fortress: 15 stops past the walls, the towers, the Palazzo Comunale and the Duomo, with GPS and about an hour of stories you start yourself. Map, GPS and audio work offline once downloaded. Entry tickets are not included.</p>
-<p class="tbmeta">€9.99 · 15 stops · ~1 h of audio · EN, ES, FR, DE, IT, PL, RU</p>
-<a class="btn bokunButton" href="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341" data-src="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341?partialView=1">Buy the audio guide — €9.99</a></div>
-</div>
 <h2 id="faq">FAQ</h2>
 <details class="faq"><summary>Is there a train station in San Gimignano?</summary><p>No. The nearest station is Poggibonsi–San Gimignano, about 12 km away, connected by bus 130.</p></details>
 <details class="faq"><summary>Is there a direct bus from Florence to San Gimignano?</summary><p>No. Take bus 131 to Poggibonsi and change to bus 130. The whole trip takes about 1.5 hours.</p></details>

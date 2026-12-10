@@ -45,9 +45,9 @@ details.menu summary::-webkit-details-marker{display:none}
 .dropdown a{display:block;padding:8px 10px;text-decoration:none;color:var(--ink);font-size:15px;border-radius:8px}.dropdown a:hover{background:var(--soft)}
 .dropdown a.all{color:var(--brand-d);font-weight:600}
 .lang a{color:var(--muted);text-decoration:none;font-size:13px;padding:6px 4px}.lang a.on{color:var(--ink);font-weight:700}
-.hero{color:#fff;padding:80px 0 60px;background:linear-gradient(rgba(30,20,12,.45),rgba(30,20,12,.62)),url('/img/skyline-1536.webp') center/cover}
+.hero{color:#fff;text-align:center;padding:84px 0 70px;background:linear-gradient(rgba(30,20,12,.45),rgba(30,20,12,.62)),url('/img/skyline-1536.webp') center/cover}
 @media(max-width:767px){.hero{background-image:linear-gradient(rgba(30,20,12,.45),rgba(30,20,12,.62)),url('/img/skyline-768.webp')}}
-.hero h1{font-size:42px;max-width:22ch;margin:0 0 .3em}.hero .byline{color:#f1e6d8}
+.hero h1{font-size:42px;max-width:24ch;margin:.15em auto .3em}.hero .byline{color:#f1e6d8}
 .herocard{margin:.6em 0}.herometa{font-size:15px;color:#f6ecdf;margin:.4em 0 1em}.hero audio{max-width:100%;width:340px;height:40px}
 .arthero{background:var(--soft);border-bottom:1px solid var(--line);padding:30px 0 26px}
 .arthero h1{font-size:36px;margin:.2em 0 .25em}
@@ -83,6 +83,43 @@ footer a{color:#e9dfd2;display:block;text-decoration:none;font-size:14px;padding
 #bokun-widgets-root{position:fixed!important;top:0!important;left:0!important;width:0!important;height:0!important;overflow:visible!important;z-index:2147483000!important}
 .bokun-widgets-cart-wrapper{position:fixed!important;top:auto!important;left:auto!important;right:16px!important;bottom:16px!important;margin:0!important;z-index:2147483000!important}
 @media(max-width:640px){.brand span{display:none}.hero h1{font-size:30px}.arthero h1{font-size:28px}.hbtns .btn,.herocard .btn{width:100%;text-align:center}.tbcard{flex-direction:column}.lang a{padding:6px 2px}.brand{font-size:16px}}
+
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.85);box-shadow:none}
+button.btn{font:inherit;font-weight:600;cursor:pointer}
+.hero .rating{display:inline-block;font-size:14px;background:rgba(255,255,255,.16);padding:5px 13px;border-radius:20px}
+.hsub{font-size:20px;max-width:44ch;margin:0 auto 1.1em;color:#f6ecdf}
+.hbtns2 .btn{margin:6px}
+.preview{max-width:760px;margin:0 auto;padding:28px 20px;text-align:center;border-bottom:1px solid var(--line)}
+.preview h2{margin:0 0 6px}.preview p{margin:0 0 14px;color:var(--muted)}.preview audio{width:100%;max-width:520px}
+section.land{padding:46px 0;border-bottom:1px solid var(--line)}section.land h2{margin-top:0}section.alt{background:var(--soft)}
+.center{text-align:center}.lead{font-size:19px;max-width:62ch;margin:0 auto 1em;color:#4a3d33}
+.hl{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:8px 0 0}
+.hl div{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--muted);background:var(--soft);border:1px solid var(--line);border-radius:24px;padding:8px 14px}
+.hl svg,.features svg{color:var(--brand);flex:0 0 auto}
+.product-card{border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 10px 34px rgba(0,0,0,.08);display:grid;grid-template-columns:1fr 1fr;max-width:900px;margin:28px auto;background:#fff;text-align:left}
+.product-card .pc-img{width:100%;height:100%;min-height:300px;object-fit:cover;object-position:18% center}
+.pc-body{padding:24px}.pc-rating{font-size:14px;color:var(--muted)}.pc-rating b{color:var(--ink)}
+.product-card h3{font-size:22px;margin:.4em 0 .3em}
+.badge{display:inline-block;background:#eef6ee;color:#2c7a2c;font-size:12px;font-weight:700;padding:3px 9px;border-radius:20px;margin-left:8px;vertical-align:middle}
+.pc-price{font-size:26px;font-weight:800;margin:.2em 0 .5em}.pc-price small{font-size:14px;font-weight:500;color:var(--muted)}
+.features{list-style:none;padding:0!important;margin:0 0 16px}
+.features li{display:flex;align-items:center;gap:10px;padding:7px 0;font-size:15px;border-bottom:1px dashed var(--line)}.features li:last-child{border-bottom:0}
+.pc-btns{display:flex;gap:10px;flex-wrap:wrap}.pc-btns .btn{margin:0;flex:1;text-align:center}
+.prose .product-card{margin:1.8em 0}.prose .product-card .pc-img{border-radius:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:20px}
+.stop{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}.stop img{aspect-ratio:3/2;object-fit:cover;width:100%}
+.s-body{padding:12px 16px}.s-body h3{margin:.2em 0}.s-body p{margin:.3em 0;font-size:15px;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:20px;counter-reset:s}
+.step{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:20px}.step h3{margin:.2em 0}
+.step::before{counter-increment:s;content:counter(s);display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;background:var(--brand);color:#fff;border-radius:50%;font-weight:700}
+.partners{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:18px}
+.partner{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}.partner img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.p-body{padding:14px 16px}.plabel{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:var(--brand)}.p-body h3{margin:.2em 0}.p-body .meta{font-size:14px;color:var(--muted);margin-bottom:8px}
+.tours{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:18px}.tour{border:1px solid var(--line);border-radius:12px;padding:16px}.tour h3{margin:0}.tour .meta{font-size:13px;color:var(--muted);margin:.2em 0 .5em}
+.authorbox{display:flex;gap:22px;align-items:flex-start}.authorbox img{width:104px;height:104px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.final{background:linear-gradient(135deg,#a4572f,#7a3f20);color:#fff;text-align:center;padding:56px 0}
+.final h2{color:#fff;margin-top:0}.final p{color:#f6e9dd;max-width:46ch;margin:0 auto 1em}.final .btn{background:#fff;color:var(--brand-d)}
+@media(max-width:760px){.product-card{grid-template-columns:1fr}.product-card .pc-img{min-height:0;max-height:260px}.authorbox{flex-direction:column;align-items:center;text-align:center}.hero{padding:56px 0 48px}.hsub{font-size:17px}.hbtns2 .btn{width:100%;margin:5px 0}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://sangimignanoguide.com/#article", "headline": "San Gimignano: The Complete Guide to Visiting on Your Own", "description": "How to visit San Gimignano on your own: tickets, the San Gimignano Pass, when to come, how long to stay and a self-guided audio walk through the towers.", "inLanguage": "en", "url": "https://sangimignanoguide.com/", "mainEntityOfPage": "https://sangimignanoguide.com/", "image": "https://sangimignanoguide.com/img/skyline-1536.webp", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Person", "name": "Eugene", "worksFor": {"@type": "Organization", "name": "TouringBee"}}, "publisher": {"@type": "Organization", "name": "TouringBee", "url": "https://touringbee.com/", "logo": {"@type": "ImageObject", "url": "https://sangimignanoguide.com/favicon-180.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sangimignanoguide.com/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is San Gimignano worth visiting?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if you plan the timing. The town is small and very popular, so midday can feel crowded, but early morning, evening and the quieter northern half are among the most atmospheric places in Tuscany."}}, {"@type": "Question", "name": "How much time do you need in San Gimignano?", "acceptedAnswer": {"@type": "Answer", "text": "Three to four hours covers the main streets, the Duomo, the town hall and the tower. A full day or an overnight stay lets you see the quieter edges and the town after the day-trippers leave."}}, {"@type": "Question", "name": "Do you need tickets to enter San Gimignano?", "acceptedAnswer": {"@type": "Answer", "text": "No. Walking the town is free. You need a ticket for the Duomo, the civic museums and the Torre Grossa; the San Gimignano Pass covers all three (€15 adults in 2026)."}}, {"@type": "Question", "name": "Can you climb the towers in San Gimignano?", "acceptedAnswer": {"@type": "Answer", "text": "You can climb one: the Torre Grossa, the tallest at 54 metres. Access is through the Palazzo Comunale and included in the San Gimignano Pass."}}, {"@type": "Question", "name": "Can you visit San Gimignano without a car?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Take the bus or train to Poggibonsi and then bus 130 to the town gates. From Florence the whole journey takes about 1.5 hours."}}, {"@type": "Question", "name": "Is there an audio guide for San Gimignano?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The TouringBee San Gimignano walking tour is a self-guided audio guide on your phone with GPS and offline maps, in seven languages, for €9.99. The Duomo also includes its own audio guide for the cathedral interior with the ticket."}}, {"@type": "Question", "name": "What is San Gimignano famous for?", "acceptedAnswer": {"@type": "Answer", "text": "Its medieval towers (14 survive out of 72), the frescoed Duomo, the view from the Torre Grossa and Vernaccia di San Gimignano, the first Italian wine to receive DOC status."}}]}, {"@type": "Product", "name": "San Gimignano self-guided audio walk", "description": "Our self-guided audio walk starts at Porta San Giovanni and ends at the ruins of the Rocca fortress: 15 stops past the walls, the towers, the Palazzo Comunale and the Duomo, with GPS and about an hour of stories you start yourself. Map, GPS and audio work offline once downloaded. Entry tickets are not included.", "image": "https://sangimignanoguide.com/img/hill-olives-1024.webp", "sku": "tuscanyt1", "brand": {"@type": "Brand", "name": "TouringBee"}, "offers": {"@type": "Offer", "price": "9.99", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://sangimignanoguide.com/"}}]}</script>
 </head>
@@ -103,15 +140,34 @@ footer a{color:#e9dfd2;display:block;text-decoration:none;font-size:14px;padding
 </div></header>
 <main>
 <div class="hero"><div class="wrap">
+<div class="rating">★ 4.6 App Store · self-guided audio walk</div>
 <h1>San Gimignano: The Complete Guide to Visiting on Your Own</h1>
-<p class="byline">By Eugene, TouringBee · Updated December 2026</p>
-<div class="herocard"><a class="btn bokunButton" href="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341" data-src="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341?partialView=1">Buy the audio guide — €9.99</a>
-<a class="btn dark" href="https://www.tiqets.com/en/san-gimignano-attractions-c104921/tickets-for-san-gimignano-pass-p974610/?partner=touringbee_limited-180893&amp;tq_campaign=sangimignanoguide" target="_blank" rel="noopener sponsored">San Gimignano Pass tickets</a></div>
-<p class="herometa">€9.99 · 15 stops · ~1 h of audio · EN, ES, FR, DE, IT, PL, RU</p>
-<audio controls preload="none" src="/audio/tuscanyt1_en_intro.mp3" aria-label="Listen to a preview"></audio>
+<p class="hsub">Tickets, timing and how to visit — plus a self-paced audio walk for the town itself.</p>
+<div class="hbtns2">
+<a class="btn dark" href="#inside">See What's Inside</a>
+<a class="btn bokunButton" href="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341" data-src="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341?partialView=1">Buy the Audio Guide</a>
+<a class="btn ghost" href="#preview" onclick="var a=document.getElementById('pv-audio');if(a){a.play();}">Listen to Preview</a>
+<a class="btn dark" href="https://www.tiqets.com/en/san-gimignano-attractions-c104921/tickets-for-san-gimignano-pass-p974610/?partner=touringbee_limited-180893&amp;tq_campaign=sangimignanoguide" target="_blank" rel="noopener sponsored">Buy the San Gimignano Pass</a>
+</div></div></div>
+<div id="preview" class="preview"><h2>Hear the guide before you go</h2><p>A 30-second sample — the same voice that walks you from Porta San Giovanni to the Rocca.</p><audio id="pv-audio" controls preload="none" src="/audio/tuscanyt1_en_intro.mp3"></audio></div>
+<section id="inside" class="land"><div class="wrap center">
+<h2>What Is This Tour?</h2>
+<p class="lead">A self-guided audio tour you play on your phone as you walk. An offline GPS map shows where you are, and you start each story yourself when you reach the spot — so you keep your eyes on the towers, not on a screen. Buy once, use offline, keep it for a year.</p>
+<div class="hl"><div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> GPS map</div><div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 2l20 20"/><path d="M5 12.5a11 11 0 0 1 14 0"/><path d="M8.5 16a6 6 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/></svg> 100% offline</div><div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg> 7 languages</div><div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 15 stops · ~1 h audio</div><div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="7" y="3" width="10" height="18" rx="2"/><line x1="11" y1="18" x2="13" y2="18"/></svg> iOS & Android</div></div>
+<div class="product-card" id="product">
+<img class="pc-img" width="1024" height="676" loading="lazy" decoding="async" src="/img/product-app-1024.webp" alt="San Gimignano self-guided audio tour in the TouringBee app">
+<div class="pc-body">
+<div class="pc-rating"><b>★ 4.6 App Store</b> · TouringBee app · iOS & Android</div>
+<h3>San Gimignano Self-Guided Audio Tour<span class="badge">Instant access</span></h3>
+<div class="pc-price">€9.99 <small>· 1 year access, no subscription</small></div>
+<ul class="features"><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 2l20 20"/><path d="M5 12.5a11 11 0 0 1 14 0"/><path d="M8.5 16a6 6 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/></svg> 100% offline — no Wi-Fi or data needed</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> Offline GPS map — you start each story yourself at the spot</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h7a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h7"/></svg> 15 stops, from Porta San Giovanni to the Rocca fortress</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg> 7 languages: EN, ES, FR, DE, IT, PL, RU</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="7" y="3" width="10" height="18" rx="2"/><line x1="11" y1="18" x2="13" y2="18"/></svg> Works on iOS & Android</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> About 1 hour of audio — the visit itself takes longer</li></ul>
+<div class="pc-btns"><a class="btn bokunButton" href="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341" data-src="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341?partialView=1">Buy the Audio Guide</a><button type="button" class="btn outline" onclick="var a=document.getElementById('home-audio');a.paused?a.play():a.pause();">Listen to Demo</button></div>
+<audio id="home-audio" preload="none" src="/audio/tuscanyt1_en_intro.mp3"></audio>
 </div></div>
-<div class="wrap prose">
-<details class="toc"><summary>On this page</summary><ol><li><a href="#san-gimignano-at-a-glance">San Gimignano at a glance</a></li><li><a href="#why-san-gimignano-is-worth-the-trip">Why San Gimignano is worth the trip</a></li><li><a href="#what-to-see-in-san-gimignano">What to see in San Gimignano</a></li><li><a href="#tickets-what-you-actually-need-to-buy">Tickets: what you actually need to buy</a></li><li><a href="#how-long-to-spend-in-san-gimignano">How long to spend in San Gimignano</a></li><li><a href="#when-to-visit">When to visit</a></li><li><a href="#seeing-it-on-your-own-vs-with-a-guide">Seeing it on your own vs with a guide</a></li><li><a href="#the-touringbee-san-gimignano-audio-walk">The TouringBee San Gimignano audio walk</a></li><li><a href="#getting-to-san-gimignano">Getting to San Gimignano</a></li><li><a href="#where-to-stay">Where to stay</a></li><li><a href="#practical-tips">Practical tips</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#faq">FAQ</a></li><li><a href="#continue-exploring">Continue exploring</a></li><li><a href="#before-you-go">Before you go</a></li></ol></details>
+
+</div></section>
+<section class="land"><div class="wrap prose">
+<details class="toc"><summary>On this page</summary><ol><li><a href="#san-gimignano-at-a-glance">San Gimignano at a glance</a></li><li><a href="#why-san-gimignano-is-worth-the-trip">Why San Gimignano is worth the trip</a></li><li><a href="#what-to-see-in-san-gimignano">What to see in San Gimignano</a></li><li><a href="#tickets-what-you-actually-need-to-buy">Tickets: what you actually need to buy</a></li><li><a href="#how-long-to-spend-in-san-gimignano">How long to spend in San Gimignano</a></li><li><a href="#when-to-visit">When to visit</a></li><li><a href="#seeing-it-on-your-own-vs-with-a-guide">Seeing it on your own vs with a guide</a></li><li><a href="#getting-to-san-gimignano">Getting to San Gimignano</a></li><li><a href="#where-to-stay">Where to stay</a></li><li><a href="#practical-tips">Practical tips</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#faq">FAQ</a></li><li><a href="#continue-exploring">Continue exploring</a></li><li><a href="#before-you-go">Before you go</a></li></ol></details>
 <div class="quick"><p><strong>Quick answer:</strong> San Gimignano is a walled hilltop town in Tuscany, about an hour from Florence and 40 minutes from Siena, famous for the 14 medieval towers that survive from a skyline of 72. You can walk the old town in a morning, climb the tallest tower with the San Gimignano Pass (€15 adults in 2026), and see the frescoed Duomo on the same ticket. Come early or stay late: most visitors arrive mid-morning and leave before dinner.</p></div>
 <p>This guide is for independent travellers who want to see San Gimignano properly rather than follow a coach group's 90-minute lap. It covers what to see, what to pay for, when to come, how long to stay and how to get there, and it points you to a separate page for each of those questions when you need more detail.</p>
 <p>San Gimignano is small, and that is exactly what makes it tricky. The historic centre covers about 14 hectares, so everyone walks the same two main streets at the same time. Knowing which streets to leave and when to leave them changes the visit completely.</p>
@@ -397,20 +453,6 @@ footer a{color:#e9dfd2;display:block;text-decoration:none;font-size:14px;padding
 <p>Coach tours make sense if you are short on time and have no car, because they also solve the transport. A live guide is the best choice if you like asking questions. An audio guide makes sense if you want the story but not the schedule. We compare all three honestly, including when we would not choose our own product, on our <a href="/san-gimignano-guided-vs-self-guided-tour/">guided vs self-guided</a> page.</p>
 <p>If you prefer an organised day out, GetYourGuide lists <a href="https://www.getyourguide.com/san-gimignano-l527/?partner_id=0M4BUCG&amp;utm_medium=travel_agent" target="_blank" rel="noopener sponsored">day trips and guided visits to San Gimignano</a>, many combined with Siena and a winery lunch.</p>
 
-<h2 id="the-touringbee-san-gimignano-audio-walk">The TouringBee San Gimignano audio walk</h2>
-<p>When we wrote this guide, we wanted it to work for the first-time visitor who has an hour or two and does not want to read signs in the sun.</p>
-<ul>
-<li><strong>Route:</strong> from Porta San Giovanni through the centre to the ruins of the Rocca fortress, covering the walls, the towers, the Palazzo Comunale, the Duomo and the side lanes.</li>
-<li><strong>Stops and audio:</strong> 15 stops and about one hour of listening in total. That is the length of the recordings, not the length of your visit: with stops, the tower climb and the Duomo, plan on three to four hours.</li>
-<li><strong>How it works:</strong> GPS map in the app, a short story at each stop that you start yourself, no group to keep up with.</li>
-<li><strong>Offline:</strong> once downloaded, the map, GPS and audio work without mobile data.</li>
-<li><strong>Languages:</strong> English, Spanish, French, German, Italian, Polish and Russian.</li>
-<li><strong>Price:</strong> €9.99, one payment, one year of access, no subscription.</li>
-<li><strong>Not included:</strong> entry tickets. The guide walks you to the Duomo and the town hall and tells you their story from outside; to go in, you need the San Gimignano Pass.</li>
-</ul>
-<p class="ctawrap"><a class="btn bokunButton" href="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341" data-src="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341?partialView=1">Get the San Gimignano audio guide — €9.99</a></p>
-<p>More about the stops, how the app works and how it fits around a Pass visit is on our <a href="/san-gimignano-self-guided-walking-tour/">San Gimignano self-guided walking tour</a> page.</p>
-
 <h2 id="getting-to-san-gimignano">Getting to San Gimignano</h2>
 <p>San Gimignano has no train station. Your options:</p>
 <div class="tablewrap"><table class="cmp">
@@ -464,13 +506,27 @@ footer a{color:#e9dfd2;display:block;text-decoration:none;font-size:14px;padding
 <li><strong>Skipping the Rocca.</strong> It is free, a few minutes' walk from the Duomo, and has one of the best views of the towers.</li>
 </ol>
 
-<div class="tbcard" id="product">
-<img src="/img/hill-olives-1024.webp" width="132" height="96" loading="lazy" alt="" class="tbthumb">
-<div><p class="tbh">Walking San Gimignano on your own?</p>
-<p>Our self-guided audio walk starts at Porta San Giovanni and ends at the ruins of the Rocca fortress: 15 stops past the walls, the towers, the Palazzo Comunale and the Duomo, with GPS and about an hour of stories you start yourself. Map, GPS and audio work offline once downloaded. Entry tickets are not included.</p>
-<p class="tbmeta">€9.99 · 15 stops · ~1 h of audio · EN, ES, FR, DE, IT, PL, RU</p>
-<a class="btn bokunButton" href="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341" data-src="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341?partialView=1">Buy the audio guide — €9.99</a></div>
-</div>
+
+</div></section>
+<section class="land alt"><div class="wrap">
+<h2>What You'll Discover on the Walk</h2><p>A few of the places and stories on the route — the full walk unfolds in the guide as you go.</p>
+<div class="grid"><div class="stop"><img width="800" height="533" loading="lazy" decoding="async" src="/img/walls-gate-800.webp" alt="San Giovanni Gate"><div class="s-body"><h3>San Giovanni Gate</h3><p>Where pilgrims on the road to Rome came through the walls.</p></div></div><div class="stop"><img width="800" height="533" loading="lazy" decoding="async" src="/img/arch-lane-800.webp" alt="Saffron and the merchants"><div class="s-body"><h3>Saffron and the merchants</h3><p>The spice trade that paid for a skyline of towers.</p></div></div><div class="stop"><img width="800" height="533" loading="lazy" decoding="async" src="/img/piazza-wide-800.webp" alt="Palazzo Comunale &amp; Torre Grossa"><div class="s-body"><h3>Palazzo Comunale & Torre Grossa</h3><p>The town hall that built the tallest tower — and then set the limit.</p></div></div><div class="stop"><img width="800" height="533" loading="lazy" decoding="async" src="/img/piazza-duomo-towers-1024.webp" alt="The Salvucci towers"><div class="s-body"><h3>The Salvucci towers</h3><p>Two towers, one family, and the rivalry behind them.</p></div></div><div class="stop"><img width="800" height="533" loading="lazy" decoding="async" src="/img/vineyard-towers-800.webp" alt="The vineyards"><div class="s-body"><h3>The vineyards</h3><p>Vernaccia, the wine that became Italy's first DOC, grows right below the walls.</p></div></div><div class="stop"><img width="800" height="533" loading="lazy" decoding="async" src="/img/skyline-768.webp" alt="Rocca di Montestaffoli"><div class="s-body"><h3>Rocca di Montestaffoli</h3><p>The old fortress where the walk ends, with the towers in front of you.</p></div></div></div>
+</div></section>
+<section id="how" class="land"><div class="wrap">
+<h2>How the Audio Tour Works</h2>
+<div class="steps"><div class="step"><h3>Buy the guide</h3><p>One payment, instant access. No subscription.</p></div><div class="step"><h3>Download the app</h3><p>Get the TouringBee app on iOS or Android and download the tour on Wi-Fi.</p></div><div class="step"><h3>Start at the gate</h3><p>Open the guide at Porta San Giovanni, follow the offline map and start each story yourself.</p></div><div class="step"><h3>Pause & resume</h3><p>Go at your own pace, stop for the Duomo or the tower, and pick up where you left off.</p></div></div>
+<p class="center" style="margin-top:22px"><a class="btn bokunButton" href="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341" data-src="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341?partialView=1">Get the Audio Guide</a></p>
+</div></section>
+<section class="land alt"><div class="wrap">
+<h2>Book Tickets & Guided Tours</h2><p>Want to go inside, or prefer a live guide? These are the partners we use.</p>
+<p class="disc">Some links on this page are affiliate links: if you book through them we may earn a commission at no extra cost to you. Our own audio guide is sold directly.</p>
+<div class="partners"><div class="partner"><img width="800" height="533" loading="lazy" src="/img/piazza-wide-800.webp" alt=""><div class="p-body"><div class="plabel">Tiqets</div><h3>San Gimignano Pass</h3><div class="meta">Duomo, Torre Grossa and civic museums · mobile ticket</div><a class="btn" href="https://www.tiqets.com/en/san-gimignano-attractions-c104921/tickets-for-san-gimignano-pass-p974610/?partner=touringbee_limited-180893&amp;tq_campaign=sangimignanoguide" target="_blank" rel="noopener sponsored">Book on Tiqets →</a></div></div><div class="partner"><img width="800" height="533" loading="lazy" src="/img/vineyard-towers-800.webp" alt=""><div class="p-body"><div class="plabel">GetYourGuide</div><h3>Guided tours & day trips</h3><div class="meta">Walking tours, wine tastings, trips from Florence and Siena</div><a class="btn" href="https://www.getyourguide.com/san-gimignano-l527/?partner_id=0M4BUCG&amp;utm_medium=travel_agent" target="_blank" rel="noopener sponsored">Book on GetYourGuide →</a></div></div><div class="partner"><img width="800" height="533" loading="lazy" src="/img/hill-olives-1024.webp" alt=""><div class="p-body"><div class="plabel">Booking.com</div><h3>Hotels in San Gimignano</h3><div class="meta">Stay inside the walls or in the vineyards</div><a class="btn" href="https://www.booking.com/searchresults.html?ss=San+Gimignano&amp;aid=1437498" target="_blank" rel="noopener sponsored">See hotels →</a></div></div></div>
+</div></section>
+<section class="land"><div class="wrap">
+<h2>More Audio Tours in Tuscany</h2>
+<div class="tours"><div class="tour"><h3>Florence</h3><div class="meta">Self-guided city walk · offline</div><a href="https://touringbee.com/product/florence-city-tour/?wpam_id=40&amp;utm_source=sangimignanoguide&amp;utm_medium=referral&amp;utm_campaign=crosssell&amp;utm_content=florence" target="_blank" rel="noopener">View tour →</a></div><div class="tour"><h3>Pisa</h3><div class="meta">Self-guided city walk · offline</div><a href="https://touringbee.com/product/pisa-city-tour/?wpam_id=40&amp;utm_source=sangimignanoguide&amp;utm_medium=referral&amp;utm_campaign=crosssell&amp;utm_content=pisa" target="_blank" rel="noopener">View tour →</a></div></div>
+</div></section>
+<section class="land"><div class="wrap prose">
 <h2 id="faq">FAQ</h2>
 <details class="faq"><summary>Is San Gimignano worth visiting?</summary><p>Yes, if you plan the timing. The town is small and very popular, so midday can feel crowded, but early morning, evening and the quieter northern half are among the most atmospheric places in Tuscany.</p></details>
 <details class="faq"><summary>How much time do you need in San Gimignano?</summary><p>Three to four hours covers the main streets, the Duomo, the town hall and the tower. A full day or an overnight stay lets you see the quieter edges and the town after the day-trippers leave.</p></details>
@@ -494,8 +550,15 @@ footer a{color:#e9dfd2;display:block;text-decoration:none;font-size:14px;padding
 <h2 id="before-you-go">Before you go</h2>
 <p>San Gimignano rewards people who give it a little more time than the coach timetable allows. Arrive before the crowd or stay after it, walk one street further than everyone else, and climb the tower if your knees agree. When you are standing in Piazza della Cisterna wondering why a small farming town built a skyline, that is the moment to press play.</p>
 <p class="ctawrap"><a class="btn bokunButton" href="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341" data-src="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341?partialView=1">Start the San Gimignano audio walk — €9.99</a></p>
-<p class="disc">Some links on this page are affiliate links: if you book through them we may earn a commission at no extra cost to you. Our own audio guide is sold directly.</p>
-</div>
+</div></section>
+<section class="land"><div class="wrap prose">
+<h2>About the Author</h2>
+<div class="authorbox"><img src="/img/author-eugene.webp" width="104" height="104" loading="lazy" alt="Eugene"><div><p>This guide is written by <strong>Eugene</strong>, founder of TouringBee and of the travel-content network paris10.travel. He worked as a tour guide before building TouringBee's self-guided audio tours, including the San Gimignano walk.</p><p>Every price, opening hour and timetable on this site is checked against the official museum, cathedral and town websites, with the season it was verified for. The aim is to leave you more confident and better prepared — and, if you want the full story on the spot, to walk it with you through the app.</p></div></div>
+</div></section>
+<section class="final"><div class="wrap">
+<h2>Walk San Gimignano With Every Story in Your Ears</h2><p>The towers, the families who built them, and the stories you will not read on the signs.</p>
+<a class="btn bokunButton" href="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341" data-src="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341?partialView=1">Get the Audio Tour — €9.99</a>
+</div></section>
 </main>
 <footer><div class="wrap"><div class="fcols">
 <div><div class="fbrand">San Gimignano<span>Guide</span></div><p class="small">A TouringBee project</p></div>
