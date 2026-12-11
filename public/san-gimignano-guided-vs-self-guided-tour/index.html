@@ -120,6 +120,16 @@ section.land{padding:46px 0;border-bottom:1px solid var(--line)}section.land h2{
 .final{background:linear-gradient(135deg,#a4572f,#7a3f20);color:#fff;text-align:center;padding:56px 0}
 .final h2{color:#fff;margin-top:0}.final p{color:#f6e9dd;max-width:46ch;margin:0 auto 1em}.final .btn{background:#fff;color:var(--brand-d)}
 @media(max-width:760px){.product-card{grid-template-columns:1fr}.product-card .pc-img{min-height:0;max-height:260px}.authorbox{flex-direction:column;align-items:center;text-align:center}.hero{padding:56px 0 48px}.hsub{font-size:17px}.hbtns2 .btn{width:100%;margin:5px 0}}
+/* v3: interleaved landing */
+.btn.big{font-size:18px;padding:16px 30px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:18px 0}
+.fact{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:12px 14px}.fk{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}.fv{font-weight:600;margin-top:4px;line-height:1.35}
+a.stop{display:block;color:inherit;text-decoration:none;transition:transform .15s,box-shadow .15s}a.stop:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.08)}
+.partner.inline{display:grid;grid-template-columns:220px 1fr;margin:26px 0;align-items:stretch}.partner.inline img{height:100%;aspect-ratio:auto;min-height:150px}
+.p-body{padding:16px 18px}.plabel{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}.partner h3{margin:.25em 0}.partner .meta{font-size:14px;color:var(--muted);margin-bottom:.7em}
+.memo{background:#fff;border:2px solid var(--brand);border-radius:14px;padding:6px 26px 14px}
+.tour{padding:0;overflow:hidden;background:#fff;display:flex;flex-direction:column}.tour img{aspect-ratio:3/2;object-fit:cover;width:100%}.t-body{padding:16px 18px 20px}.tour p{margin:.3em 0 .5em}
+@media(max-width:760px){.partner.inline{grid-template-columns:1fr}.partner.inline img{min-height:0;aspect-ratio:16/10}.btn.big{width:100%}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://sangimignanoguide.com/san-gimignano-guided-vs-self-guided-tour/#article", "headline": "San Gimignano Guided Tour vs Self-Guided: Which Should You Choose?", "description": "Coach day trip, local guide or self-guided audio walk? An honest comparison of the ways to tour San Gimignano: time in town, cost, flexibility and who each suits.", "inLanguage": "en", "url": "https://sangimignanoguide.com/san-gimignano-guided-vs-self-guided-tour/", "mainEntityOfPage": "https://sangimignanoguide.com/san-gimignano-guided-vs-self-guided-tour/", "image": "https://sangimignanoguide.com/img/skyline-1536.webp", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Person", "name": "Eugene", "worksFor": {"@type": "Organization", "name": "TouringBee"}}, "publisher": {"@type": "Organization", "name": "TouringBee", "url": "https://touringbee.com/", "logo": {"@type": "ImageObject", "url": "https://sangimignanoguide.com/favicon-180.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sangimignanoguide.com/"}, {"@type": "ListItem", "position": 2, "name": "San Gimignano Guided Tour vs Self-Guided: Which Should You Choose?", "item": "https://sangimignanoguide.com/san-gimignano-guided-vs-self-guided-tour/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do you need a guide in San Gimignano?", "acceptedAnswer": {"@type": "Answer", "text": "No. The town is small and easy to navigate. A guide, live or audio, adds the history and the stories behind the towers."}}, {"@type": "Question", "name": "Is a day trip from Florence to San Gimignano worth it?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if you have no car and want to see several towns. Expect limited time in San Gimignano itself, usually around two hours."}}, {"@type": "Question", "name": "How long is a guided tour of San Gimignano?", "acceptedAnswer": {"@type": "Answer", "text": "Most in-town walking tours last 1.5–2 hours. Coach day trips are full-day tours with about 1.5–2 hours in San Gimignano."}}, {"@type": "Question", "name": "What is the best self-guided tour of San Gimignano?", "acceptedAnswer": {"@type": "Answer", "text": "Any good self-guided tour should give you a route, a map and context at each stop. The TouringBee audio walk does that from Porta San Giovanni to the Rocca, offline, in seven languages, for €9.99."}}, {"@type": "Question", "name": "Can I do a self-guided tour without a car?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Take the bus or train to Poggibonsi and bus 130 to Porta San Giovanni, where the walk starts."}}, {"@type": "Question", "name": "Does the Duomo have an audio guide?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Duomo ticket includes an audio guide to the interior."}}, {"@type": "Question", "name": "Is San Gimignano good to visit on your own?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is compact, safe and pedestrian. Arriving early or staying late is easier on your own than with a group."}}]}]}</script>
 </head>
@@ -216,9 +226,9 @@ section.land{padding:46px 0;border-bottom:1px solid var(--line)}section.land h2{
 <td>Just you</td>
 </tr>
 <tr>
-<td><strong>Price level</strong></td>
-<td>Highest</td>
-<td>Mid</td>
+<td><strong>Price</strong></td>
+<td>Depends on the tour; transport included</td>
+<td>Depends on the guide and group size</td>
 <td>€9.99 for TouringBee</td>
 </tr>
 <tr>
@@ -232,41 +242,53 @@ section.land{padding:46px 0;border-bottom:1px solid var(--line)}section.land h2{
 
 <h2 id="coach-day-trips-from-florence-or-siena">Coach day trips from Florence or Siena</h2>
 <p>Most visitors to San Gimignano arrive on one of these. They usually combine San Gimignano with Siena and a winery lunch in Chianti, sometimes with Pisa or Monteriggioni.</p>
-<p><strong>What is good about them:</strong>
-- Transport is solved. There is no direct bus from Florence, and the train-plus-bus route takes about 1.5 hours.
-- You see several places in a day.
-- A guide explains the region on the road.</p>
-<p><strong>What to know:</strong>
-- Time in San Gimignano is usually short, often 1.5–2 hours.
-- You arrive when everyone else does: coaches tend to reach town around 10:00–11:00.
-- Interiors are often not included, and the free time may not be long enough to climb the tower and see the Duomo.</p>
+<p><strong>What is good about them:</strong></p>
+<ul>
+<li>Transport is solved. There is no direct bus from Florence, and the train-plus-bus route takes about 1.5 hours.</li>
+<li>You see several places in a day.</li>
+<li>A guide explains the region on the road.</li>
+</ul>
+<p><strong>What to know:</strong></p>
+<ul>
+<li>Time in San Gimignano is usually short, often 1.5–2 hours.</li>
+<li>You arrive when everyone else does: coaches tend to reach town around 10:00–11:00.</li>
+<li>Interiors are often not included, and the free time may not be long enough to climb the tower and see the Duomo.</li>
+</ul>
 <p><strong>Choose it if</strong> you are based in Florence without a car and want to see several Tuscan towns in one day. GetYourGuide lists <a href="https://www.getyourguide.com/san-gimignano-l527/?partner_id=0M4BUCG&amp;utm_medium=travel_agent" target="_blank" rel="noopener sponsored">day trips that include San Gimignano</a>, many with Siena and a winery lunch.</p>
 
 <h2 id="local-guided-walks-in-san-gimignano">Local guided walks in San Gimignano</h2>
 <p>Licensed local guides offer walking tours of the town, either as small groups or private tours. Some include entry to the Duomo or the civic museums.</p>
-<p><strong>What is good about them:</strong>
-- You can ask anything, and good guides adapt the walk to the group.
-- A local knows current details: which sites are open, where to eat.
-- Private tours can be tailored for families or specific interests.</p>
-<p><strong>What to know:</strong>
-- You need to get to San Gimignano yourself.
-- Start times are fixed, and many run when the town is busiest.
-- Group walks follow the guide's pace.</p>
+<p><strong>What is good about them:</strong></p>
+<ul>
+<li>You can ask anything, and good guides adapt the walk to the group.</li>
+<li>A local knows current details: which sites are open, where to eat.</li>
+<li>Private tours can be tailored for families or specific interests.</li>
+</ul>
+<p><strong>What to know:</strong></p>
+<ul>
+<li>You need to get to San Gimignano yourself.</li>
+<li>Start times are fixed, and many run when the town is busiest.</li>
+<li>Group walks follow the guide's pace.</li>
+</ul>
 <p><strong>Choose it if</strong> you enjoy a conversation, want to ask questions, or are celebrating something and want a private experience. The Duomo's own office also arranges guided visits of the cathedral complex.</p>
 
 <h2 id="self-guided-audio-walks">Self-guided audio walks</h2>
 <p>A self-guided audio walk is a route and a set of stories on your phone. You start when you want, stop where you want and finish when you want.</p>
-<p><strong>What TouringBee's San Gimignano walk includes:</strong>
-- A route from <strong>Porta San Giovanni</strong> to the ruins of the <strong>Rocca di Montestaffoli</strong>, covering the walls, the towers, the Palazzo Comunale, the Duomo and the side lanes.
-- <strong>15 stops and about one hour of audio.</strong> That is the length of the recordings; on foot, allow about two hours, or three to four with the Duomo and the tower.
-- A <strong>GPS map</strong> that shows where you are and where the next stop is.
-- <strong>Offline use</strong>: once downloaded, the map, GPS and audio work without mobile data.
-- <strong>Seven languages</strong>: English, Spanish, French, German, Italian, Polish and Russian.
-- <strong>€9.99</strong>, one payment, one year of access, no subscription.</p>
-<p><strong>What it does not include:</strong>
-- Entry tickets. To go inside the Duomo, the Palazzo Comunale and the Torre Grossa, you need the San Gimignano Pass (€15 adults in 2026).
-- Answers to your questions. It is a recording, not a person.
-- Transport to San Gimignano.</p>
+<p><strong>What TouringBee's San Gimignano walk includes:</strong></p>
+<ul>
+<li>A route from <strong>Porta San Giovanni</strong> to the ruins of the <strong>Rocca di Montestaffoli</strong>, covering the walls, the towers, the Palazzo Comunale, the Duomo and the side lanes.</li>
+<li><strong>15 stops and about one hour of audio.</strong> That is the length of the recordings; on foot, allow about two hours, or three to four with the Duomo and the tower.</li>
+<li>A <strong>GPS map</strong> that shows where you are and where the next stop is.</li>
+<li><strong>Offline use</strong>: once downloaded, the map, GPS and audio work without mobile data.</li>
+<li><strong>Seven languages</strong>: English, Spanish, French, German, Italian, Polish and Russian.</li>
+<li><strong>€9.99</strong>, one payment, one year of access, no subscription.</li>
+</ul>
+<p><strong>What it does not include:</strong></p>
+<ul>
+<li>Entry tickets. The tower needs the Civic Museums ticket (€10), the Duomo its own ticket (€7), or both with the San Gimignano Pass (€15).</li>
+<li>Answers to your questions. It is a recording, not a person.</li>
+<li>Transport to San Gimignano.</li>
+</ul>
 <p><strong>Choose it if</strong> you have a car or are staying nearby, want to arrive early or stay late, are travelling with children who need breaks, or prefer your own pace. More detail on the route and the app is on our <a href="/san-gimignano-self-guided-walking-tour/">self-guided walking tour</a> page.</p>
 
 <figure><img src="/img/arch-tower-1024.webp" width="1024" height="683" loading="lazy" decoding="async" alt="Looking through a stone arch towards a tower in San Gimignano"></figure>
@@ -317,7 +339,7 @@ section.land{padding:46px 0;border-bottom:1px solid var(--line)}section.land h2{
 <h2 id="time-of-day-the-hidden-difference">Time of day: the hidden difference</h2>
 <p>The biggest difference between the formats is not price or depth. It is <em>when</em> each one puts you in town.</p>
 <p>San Gimignano has around 7,400 residents and, according to its mayor, more than 3.5 million visitors a year, most of them day-trippers. Coach groups concentrate in the late morning and early afternoon. Fixed-time walking tours often run in the same hours, because that is when visitors are in town.</p>
-<p>A self-guided walk is the only format that lets you be on the street at 8:30 or 18:30, when the lanes are empty and the light is warm. If what you want is the San Gimignano of the photographs, that matters more than anything else on this page.</p>
+<p>A self-guided walk, with an audio guide or just a map, lets you be on the street at 8:30 or 18:30, when the lanes are empty and the light is warm. If what you want is the San Gimignano of the photographs, that matters more than anything else on this page.</p>
 <div class="tablewrap"><table class="cmp">
 <thead>
 <tr>
@@ -469,7 +491,7 @@ section.land{padding:46px 0;border-bottom:1px solid var(--line)}section.land h2{
 <footer><div class="wrap"><div class="fcols">
 <div><div class="fbrand">San Gimignano<span>Guide</span></div><p class="small">A TouringBee project</p></div>
 <div><h3>Explore</h3><a href="/san-gimignano-self-guided-walking-tour/">The audio guide</a><a href="/guides/">All guides</a><a href="https://touringbee.com/shop-tbee/" target="_blank" rel="noopener">All TouringBee tours</a></div>
-<div><h3>Legal</h3><a href="/privacy-policy">Privacy Policy</a><a href="https://touringbee.com/terms-and-conditions-of-use/" target="_blank" rel="noopener">Terms of Use</a><a href="/affiliate-disclosure">Affiliate Disclosure</a></div>
+<div><h3>Legal</h3><a href="/privacy-policy">Privacy Policy</a><a href="https://touringbee.com/terms-and-conditions-of-use/" target="_blank" rel="noopener">Terms of Use</a><a href="/affiliate-disclosure">Affiliate Disclosure</a><a href="#" onclick="if(window.zaraz&&zaraz.showConsentModal){zaraz.showConsentModal();}return false;">Cookie settings</a></div>
 <div><h3>Contact</h3><a href="mailto:info@touringbee.com">info@touringbee.com</a><a href="https://www.instagram.com/touringbeeapp" target="_blank" rel="noopener">Instagram</a></div>
 <div><h3>Languages</h3><a href="/">English</a><a href="/ru/">Русский</a></div>
 </div>

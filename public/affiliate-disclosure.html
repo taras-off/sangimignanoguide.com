@@ -98,6 +98,16 @@ section.land{padding:46px 0;border-bottom:1px solid var(--line)}section.land h2{
 .final{background:linear-gradient(135deg,#a4572f,#7a3f20);color:#fff;text-align:center;padding:56px 0}
 .final h2{color:#fff;margin-top:0}.final p{color:#f6e9dd;max-width:46ch;margin:0 auto 1em}.final .btn{background:#fff;color:var(--brand-d)}
 @media(max-width:760px){.product-card{grid-template-columns:1fr}.product-card .pc-img{min-height:0;max-height:260px}.authorbox{flex-direction:column;align-items:center;text-align:center}.hero{padding:56px 0 48px}.hsub{font-size:17px}.hbtns2 .btn{width:100%;margin:5px 0}}
+/* v3: interleaved landing */
+.btn.big{font-size:18px;padding:16px 30px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:18px 0}
+.fact{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:12px 14px}.fk{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}.fv{font-weight:600;margin-top:4px;line-height:1.35}
+a.stop{display:block;color:inherit;text-decoration:none;transition:transform .15s,box-shadow .15s}a.stop:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.08)}
+.partner.inline{display:grid;grid-template-columns:220px 1fr;margin:26px 0;align-items:stretch}.partner.inline img{height:100%;aspect-ratio:auto;min-height:150px}
+.p-body{padding:16px 18px}.plabel{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}.partner h3{margin:.25em 0}.partner .meta{font-size:14px;color:var(--muted);margin-bottom:.7em}
+.memo{background:#fff;border:2px solid var(--brand);border-radius:14px;padding:6px 26px 14px}
+.tour{padding:0;overflow:hidden;background:#fff;display:flex;flex-direction:column}.tour img{aspect-ratio:3/2;object-fit:cover;width:100%}.t-body{padding:16px 18px 20px}.tour p{margin:.3em 0 .5em}
+@media(max-width:760px){.partner.inline{grid-template-columns:1fr}.partner.inline img{min-height:0;aspect-ratio:16/10}.btn.big{width:100%}}
 </style></head><body>
 <header class="top"><div class="wrap topbar">
 <a class="brand" href="/"><img src="/img/logo.webp" width="30" height="30" alt="">San Gimignano<span>Guide</span></a>
@@ -119,7 +129,7 @@ section.land{padding:46px 0;border-bottom:1px solid var(--line)}section.land h2{
 </div></main><footer><div class="wrap"><div class="fcols">
 <div><div class="fbrand">San Gimignano<span>Guide</span></div><p class="small">A TouringBee project</p></div>
 <div><h3>Explore</h3><a href="/san-gimignano-self-guided-walking-tour/">The audio guide</a><a href="/guides/">All guides</a><a href="https://touringbee.com/shop-tbee/" target="_blank" rel="noopener">All TouringBee tours</a></div>
-<div><h3>Legal</h3><a href="/privacy-policy">Privacy Policy</a><a href="https://touringbee.com/terms-and-conditions-of-use/" target="_blank" rel="noopener">Terms of Use</a><a href="/affiliate-disclosure">Affiliate Disclosure</a></div>
+<div><h3>Legal</h3><a href="/privacy-policy">Privacy Policy</a><a href="https://touringbee.com/terms-and-conditions-of-use/" target="_blank" rel="noopener">Terms of Use</a><a href="/affiliate-disclosure">Affiliate Disclosure</a><a href="#" onclick="if(window.zaraz&&zaraz.showConsentModal){zaraz.showConsentModal();}return false;">Cookie settings</a></div>
 <div><h3>Contact</h3><a href="mailto:info@touringbee.com">info@touringbee.com</a><a href="https://www.instagram.com/touringbeeapp" target="_blank" rel="noopener">Instagram</a></div>
 <div><h3>Languages</h3><a href="/">English</a><a href="/ru/">Русский</a></div>
 </div>

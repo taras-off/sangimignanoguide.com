@@ -26,10 +26,10 @@ This page lists the sights in the order you meet them walking north from Porta S
 | 2 | Via San Giovanni | Free | 15 min | The main street and tower-houses |
 | 3 | Piazza della Cisterna | Free | 15 min | The well and the towers around it |
 | 4 | Piazza del Duomo | Free | 10 min | The civic heart of town |
-| 5 | Duomo (Collegiata) | Pass / Duomo ticket | 45 min | Fresco cycles, Santa Fina chapel |
-| 6 | Palazzo Comunale | Pass | 30 min | Council hall and frescoed chambers |
-| 7 | Pinacoteca | Pass | 20 min | Filippino Lippi, Pinturicchio |
-| 8 | Torre Grossa | Pass | 20–30 min | The only climbable tower |
+| 5 | Duomo (Collegiata) | Duomo ticket (€7) or Pass | 45 min | Fresco cycles, Santa Fina chapel |
+| 6 | Palazzo Comunale | Civic Museums (€10) or Pass | 30 min | Council hall and frescoed chambers |
+| 7 | Pinacoteca | Civic Museums or Pass | 20 min | Filippino Lippi, Pinturicchio |
+| 8 | Torre Grossa | Civic Museums or Pass | 20–30 min | The only climbable tower |
 | 9 | Rocca di Montestaffoli | Free | 20 min | The view of the towers |
 | 10 | Via San Matteo | Free | 20 min | Quieter street, tower-houses |
 | 11 | Sant'Agostino | Free | 20 min | Benozzo Gozzoli frescoes |
@@ -61,7 +61,7 @@ A triangular square named after the cistern and well at its centre, built in the
 
 A few steps away, the second square is the civic and religious centre. Around it stand the Palazzo Comunale (the town hall), the Torre Grossa, the older Palazzo del Podestà with the Torre Rognosa (about 51 metres), the twin towers of the Salvucci family nearby, and the steps of the Duomo.
 
-**Look for:** the difference between the family towers and the town's own tower. The town built the tallest one on purpose; after it was finished, according to UNESCO's description of the site, nobody was allowed to build higher.
+**Look for:** the difference between the family towers and the town's own tower. The town built the tallest one on purpose and capped the height of the family towers.
 
 ## 5. The Duomo (Collegiata di Santa Maria Assunta)
 
@@ -69,7 +69,7 @@ Plain on the outside, completely painted inside. The walls of the nave carry two
 
 **Look for:** the two walls as a pair. Stories from the Old Testament on one side face stories from the New on the other, as if the walls are answering each other.
 
-**Ticket:** included in the San Gimignano Pass, or sold separately at the cathedral. The ticket includes an audio guide for the interior. **Hours (2026):** April–October, weekdays 10:00–19:30, Saturday 10:00–17:00, Sunday 12:30–19:30; shorter in winter. Closed 15–31 January, 12 March and 15–30 November.
+**Ticket:** €7 (reduced €4) or the San Gimignano Pass; includes an audio guide for the interior. **Hours (2026):** April–October, weekdays 10:00–19:30, Saturday 10:00–17:00, Sunday 12:30–19:30; shorter in winter. Closed 16 January – 15 February 2027, 12 March and 25 December.
 
 ## 6. Palazzo Comunale
 
@@ -119,13 +119,13 @@ The northern gate and the lanes along the walls are where San Gimignano feels mo
 
 ## What is free and what needs a ticket
 
-| Free | Needs the San Gimignano Pass (€15 / €12) |
+| Free | Needs a ticket |
 |---|---|
-| All streets, squares and gates | Duomo and Museum of Sacred Art |
-| Piazza della Cisterna and the well | Palazzo Comunale |
+| All streets, squares and gates | Duomo and Museum of Sacred Art — €7 |
+| Piazza della Cisterna and the well | Palazzo Comunale — €10 with the tower |
 | Rocca di Montestaffoli | Pinacoteca |
 | Sant'Agostino | Torre Grossa |
-| The walls | Other civic museums (some temporarily closed) |
+| The walls | Everything together — San Gimignano Pass, €15 |
 
 Details of prices, hours and how to buy are on our [San Gimignano tickets](/san-gimignano-tickets/) page.
 
@@ -183,10 +183,10 @@ The skyline of medieval towers, best seen from the Rocca or from the top of the 
 The streets, both central squares, the town walls, the Rocca di Montestaffoli and the church of Sant'Agostino with its Gozzoli frescoes.
 
 **How many towers does San Gimignano have?**
-Fourteen survive from the 72 that stood at the town's peak. The tallest is the Torre Grossa at 54 metres.
+Fourteen survive from roughly 72 built in the Middle Ages. The tallest is the Torre Grossa at 54 metres.
 
 **Which tower can you climb in San Gimignano?**
-Only the Torre Grossa, through the Palazzo Comunale, with the San Gimignano Pass.
+Only the Torre Grossa, through the Palazzo Comunale, with the Civic Museums ticket (€10) or the San Gimignano Pass. It is closed from 11 January to 28 February 2027.
 
 **Is the Duomo of San Gimignano worth visiting?**
 Yes. The exterior is plain, but the interior is covered with 14th-century fresco cycles and has a Renaissance chapel with Ghirlandaio frescoes.

@@ -29,7 +29,7 @@ If you are still at the planning stage, start with our [complete guide to San Gi
 | **Context and stories** | Yes, often brief | Yes, with questions | Yes, at each stop |
 | **Interiors** | Sometimes included | Sometimes, with tickets | Not included (use the Pass) |
 | **Group** | Large | Small | Just you |
-| **Price level** | Highest | Mid | €9.99 for TouringBee |
+| **Price** | Depends on the tour; transport included | Depends on the guide and group size | €9.99 for TouringBee |
 | **Best for** | No car, little time, several towns in a day | Curious travellers who like a conversation | Independent travellers, families, people with a car |
 
 ---
@@ -39,11 +39,13 @@ If you are still at the planning stage, start with our [complete guide to San Gi
 Most visitors to San Gimignano arrive on one of these. They usually combine San Gimignano with Siena and a winery lunch in Chianti, sometimes with Pisa or Monteriggioni.
 
 **What is good about them:**
+
 - Transport is solved. There is no direct bus from Florence, and the train-plus-bus route takes about 1.5 hours.
 - You see several places in a day.
 - A guide explains the region on the road.
 
 **What to know:**
+
 - Time in San Gimignano is usually short, often 1.5–2 hours.
 - You arrive when everyone else does: coaches tend to reach town around 10:00–11:00.
 - Interiors are often not included, and the free time may not be long enough to climb the tower and see the Duomo.
@@ -57,11 +59,13 @@ Most visitors to San Gimignano arrive on one of these. They usually combine San 
 Licensed local guides offer walking tours of the town, either as small groups or private tours. Some include entry to the Duomo or the civic museums.
 
 **What is good about them:**
+
 - You can ask anything, and good guides adapt the walk to the group.
 - A local knows current details: which sites are open, where to eat.
 - Private tours can be tailored for families or specific interests.
 
 **What to know:**
+
 - You need to get to San Gimignano yourself.
 - Start times are fixed, and many run when the town is busiest.
 - Group walks follow the guide's pace.
@@ -75,6 +79,7 @@ Licensed local guides offer walking tours of the town, either as small groups or
 A self-guided audio walk is a route and a set of stories on your phone. You start when you want, stop where you want and finish when you want.
 
 **What TouringBee's San Gimignano walk includes:**
+
 - A route from **Porta San Giovanni** to the ruins of the **Rocca di Montestaffoli**, covering the walls, the towers, the Palazzo Comunale, the Duomo and the side lanes.
 - **15 stops and about one hour of audio.** That is the length of the recordings; on foot, allow about two hours, or three to four with the Duomo and the tower.
 - A **GPS map** that shows where you are and where the next stop is.
@@ -83,7 +88,8 @@ A self-guided audio walk is a route and a set of stories on your phone. You star
 - **€9.99**, one payment, one year of access, no subscription.
 
 **What it does not include:**
-- Entry tickets. To go inside the Duomo, the Palazzo Comunale and the Torre Grossa, you need the San Gimignano Pass (€15 adults in 2026).
+
+- Entry tickets. The tower needs the Civic Museums ticket (€10), the Duomo its own ticket (€7), or both with the San Gimignano Pass (€15).
 - Answers to your questions. It is a recording, not a person.
 - Transport to San Gimignano.
 
@@ -112,7 +118,7 @@ The biggest difference between the formats is not price or depth. It is *when* e
 
 San Gimignano has around 7,400 residents and, according to its mayor, more than 3.5 million visitors a year, most of them day-trippers. Coach groups concentrate in the late morning and early afternoon. Fixed-time walking tours often run in the same hours, because that is when visitors are in town.
 
-A self-guided walk is the only format that lets you be on the street at 8:30 or 18:30, when the lanes are empty and the light is warm. If what you want is the San Gimignano of the photographs, that matters more than anything else on this page.
+A self-guided walk, with an audio guide or just a map, lets you be on the street at 8:30 or 18:30, when the lanes are empty and the light is warm. If what you want is the San Gimignano of the photographs, that matters more than anything else on this page.
 
 | Format | When you are typically in town |
 |---|---|

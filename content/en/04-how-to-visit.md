@@ -10,7 +10,7 @@ verified: "Hours and prices checked December 2026"
 
 # How to Visit San Gimignano: Timing, Order and Ready-Made Plans
 
-**Quick answer:** Arrive before 10:00 or after 16:00, park outside the walls (or take bus 130 from Poggibonsi), and walk up from Porta San Giovanni. See the Duomo and the Torre Grossa with the San Gimignano Pass (€15 in 2026) while the town is quiet, spend the busy middle of the day in the side lanes or at lunch, and finish at the Rocca di Montestaffoli for the view. Three to four hours covers the essentials; one night lets you see the town without the crowds.
+**Quick answer:** Arrive before 10:00 or after 17:00, park outside the walls (or take bus 130 from Poggibonsi), and walk up from Porta San Giovanni. See the Duomo and the Torre Grossa while the town is quiet (the San Gimignano Pass covers both for €15; the €10 Civic Museums ticket covers the tower alone), spend the busy middle of the day in the side lanes or at lunch, and finish at the Rocca di Montestaffoli for the view. Three to four hours covers the essentials; one night lets you see the town without the crowds.
 
 San Gimignano is easy to reach and easy to walk, which is exactly why so many people visit it badly. The town is small, everyone arrives at the same time, and everyone walks the same street. The difference between a crowded hour and a memorable half day is mostly timing and order.
 
@@ -22,9 +22,9 @@ This page is the planning page. It tells you how long to stay, which way round t
 
 | Decision | Options | Our advice |
 |---|---|---|
-| **When to arrive** | Morning, midday, afternoon | Before 10:00 or after 16:00 |
+| **When to arrive** | Morning, midday, afternoon | Before 10:00 or after 17:00 |
 | **How long to stay** | 2 h, half day, full day, overnight | Half day minimum; overnight if you can |
-| **What to go inside** | Nothing, Duomo only, Pass | The Pass if you want the tower |
+| **What to go inside** | Nothing, the Duomo, the tower, everything | Civic Museums ticket for the tower; the Pass if you want the Duomo too |
 | **How to see the town** | Wander, audio walk, live guide | Audio walk for flexibility; live guide for questions |
 
 Get these four right and the rest takes care of itself.
@@ -101,8 +101,8 @@ Things that are easy to skip: the commercial "museums" along the main street (to
 |---|---|
 | 09:00 | Arrive at P1/P2 or by bus 130; start at Porta San Giovanni |
 | 09:15 | Begin the audio walk; reach the piazzas before the crowds |
-| 10:00 | Duomo at opening (weekdays) |
-| 10:45 | Palazzo Comunale, Pinacoteca, Torre Grossa |
+| 10:00 | Duomo at opening (weekdays; on Sundays it opens at 12:30) |
+| 11:00 | Palazzo Comunale, Pinacoteca, Torre Grossa (in winter the museums open at 11:00) |
 | 11:45 | Finish the walk at the Rocca; view of the towers |
 | 12:30 | Lunch away from the main piazzas, or leave as the crowds peak |
 
@@ -122,13 +122,13 @@ Things that are easy to skip: the commercial "museums" along the main street (to
 | When | Plan |
 |---|---|
 | Day 1, 15:00 | Check in; leave the car where the hotel tells you (ZTL rules apply) |
-| Day 1, 16:30 | Museums and the tower as the groups leave |
+| Day 1, 16:00 | Museums and the tower as the groups leave (November–March last entry is 17:00) |
 | Day 1, 18:00 | Audio walk in the evening light; finish at the Rocca |
 | Day 1, 20:00 | Dinner inside the walls |
 | Day 2, 08:00 | Empty streets; coffee in Piazza della Cisterna |
 | Day 2, 10:00 | Duomo at opening; leave before the midday rush |
 
-The Pass is valid for more than one day, so in Plan C you can split the museums across the evening and the next morning.
+The Pass is valid for three days, so in Plan C you can split the museums across the evening and the next morning. In winter 2027, allow for closures: the town hall and tower are closed 11 January–28 February, the Duomo 16 January–15 February.
 
 ---
 
@@ -141,7 +141,7 @@ There is no wrong answer, but the choice changes how the plans above work.
 | Fits Plans A–C | Yes | Partly (fixed time) | No (fixed 1.5–2 h) |
 | Transport included | No | No | Yes |
 | Context | Yes | Yes, plus questions | Yes |
-| Cost | €9.99 | Per person or private | Highest |
+| Cost | €9.99 | Depends on the guide and group | Depends on the tour; transport included |
 
 If you do not have a car and do not want to deal with buses, a [day trip from Florence that includes San Gimignano](https://www.getyourguide.com/san-gimignano-l527/?partner_id=0M4BUCG&utm_medium=travel_agent) solves transport, though at the cost of time in town. If you have a car or are staying nearby, the self-guided route gives you the most control. We compare these options in detail on our [guided vs self-guided](/san-gimignano-guided-vs-self-guided-tour/) page.
 
@@ -175,7 +175,7 @@ If you are seeing several walled towns on this trip, TouringBee also has self-gu
 ## Practical tips
 
 - **Book a room for Easter, 25 April, 1 May and summer weekends.** Inside the walls, rooms go early.
-- **Check the Duomo's closures** before you fix your date: it closes 15–31 January, 12 March and 15–30 November.
+- **Check closures** before you fix your date: the Duomo is closed 16 January–15 February 2027, 12 March and 25 December; the town hall and tower 11 January–28 February 2027.
 - **Keep an eye on the bus back.** The last convenient connection to Florence is earlier than you might expect.
 - **Eat lunch late or early.** Restaurants on the main piazzas are busiest from 12:30 to 14:00.
 - **Use the downtime.** The busiest hours are good for the side lanes, the walls and the Rocca garden.
@@ -196,7 +196,7 @@ If you are seeing several walled towns on this trip, TouringBee also has self-gu
 Three to four hours covers the main streets, the Duomo, the Palazzo Comunale and the Torre Grossa. A full day or one night lets you see the quieter northern half and the town after the day visitors leave.
 
 **What is the best time of day to visit San Gimignano?**
-Before 10:00 or after 16:00. Coach groups are concentrated in the late morning and early afternoon.
+Before 10:00 or after 17:00. Coach groups are concentrated in the late morning and early afternoon.
 
 **Is one day enough for San Gimignano?**
 Yes. One full day is more than enough to see the town. An overnight stay adds the evening and early morning, which are the quietest times.

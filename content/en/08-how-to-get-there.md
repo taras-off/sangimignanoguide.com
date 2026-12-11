@@ -12,7 +12,7 @@ verified: "Routes and ZTL rules checked December 2026"
 
 **Quick answer:** San Gimignano has no train station. From **Florence**, take bus **131** from the bus station near Santa Maria Novella to **Poggibonsi** (about an hour), then bus **130** to **Porta San Giovanni** (about 25–30 minutes); or take a regional train to Poggibonsi and the same bus 130. By **car**, it is about an hour from Florence and 40–45 minutes from Siena; park outside the walls in **P1–P4**, because the old town is a camera-controlled **ZTL**.
 
-San Gimignano is easy to reach once you know that everything goes through Poggibonsi, the town in the valley below. There is no direct bus from Florence, which surprises a lot of first-time visitors, and the car parks are outside the walls, which surprises a lot of drivers.
+San Gimignano is easy to reach once you know that almost every public-transport route goes through Poggibonsi, the town in the valley below. There is no direct bus from Florence, which surprises a lot of first-time visitors, and the car parks are outside the walls, which surprises a lot of drivers.
 
 This page covers every practical way to get there: public transport from Florence, Siena and Pisa, driving and parking, the limited-traffic zone, and organised day trips. The bus and the car parks both leave you near Porta San Giovanni, which is also where our [San Gimignano audio walk](#audio) begins, so you can start the moment you arrive. For everything else about the trip, see our [complete guide to San Gimignano](/).
 
@@ -26,7 +26,7 @@ This page covers every practical way to get there: public transport from Florenc
 |---|---|---|---|
 | **Florence** | Bus 131 → Poggibonsi → bus 130 | ~1 h 30 min | ~1 h |
 | **Florence** | Regional train → Poggibonsi → bus 130 | ~1 h 30 min | — |
-| **Siena** | Bus or train → Poggibonsi → bus 130 | ~1 h 15 min | ~40–45 min |
+| **Siena** | Bus 130 (some runs from Siena), or train → Poggibonsi → bus 130 | ~1 h 15 min | ~40–45 min |
 | **Pisa** | Train (change at Empoli) → Poggibonsi → bus 130 | ~2 h 15 min | ~1 h 30 min |
 | **Florence airport** | Tram/bus to city, then as above | ~2 h | ~55 min |
 
@@ -48,6 +48,7 @@ This is the most common public-transport route.
 | Poggibonsi → San Gimignano | 130 | ~25–30 min |
 
 **Tips:**
+
 - Tickets for regional buses are cheap and sold at the bus station; you do not need to book ahead.
 - Check the **return times** before you start exploring. Evening services back to Poggibonsi are less frequent.
 - Timetables are published by Autolinee Toscane (at-bus.it). Weekend and holiday timetables differ.
@@ -65,10 +66,9 @@ Trenitalia also sells a combined **train + bus** ticket for San Gimignano on its
 
 ## From Siena
 
-The route also goes through Poggibonsi.
-
-- **By bus or train to Poggibonsi**, then **bus 130** to San Gimignano.
-- Allow around 1 hour 15 minutes including the change.
+- **Bus 130.** The Autolinee Toscane line links Siena, Poggibonsi and San Gimignano; some runs start in Siena, others need a change in Poggibonsi. Timetables changed on 7 December 2026, so check your run on [at-bus.it](https://www.at-bus.it/it).
+- **By train to Poggibonsi**, then bus 130.
+- With a change, allow around 1 hour 15 minutes.
 - **By car,** it is about 40–45 minutes on the Siena–Florence road, exiting at Poggibonsi.
 
 ## From Pisa
@@ -101,7 +101,15 @@ The historic centre is closed to visitors' cars. Use one of the four municipal c
 | **P3 Bagnaia Superiore** | North | Porta San Matteo | Certaldo / the north |
 | **P4 Bagnaia Inferiore** | North | Porta San Matteo | Certaldo / the north |
 
-All are a short walk from the gates. Pay at the machine before returning to your car; machines take cash and cards. Tariffs differ by car park and change by season, so check the board on arrival. Some car parks give a small discount if you show a Civic Museums ticket.
+All are a short walk from the gates. Pay at the machine before returning to your car; machines take cash and cards. Rates differ by car park: P1 is the cheapest and closest to Porta San Giovanni, where our audio walk starts.
+
+| Car park | First hours | After that | Max for the first 24 h | Night (20:00–08:00) |
+|---|---|---|---|---|
+| P1 Giubileo | €2.50 per hour (1st and 2nd hour) | €1.50 per hour | €8 | €1 |
+| P2 Montemaggio | €3 first hour, €2.50 second | €2 per hour | €15 | €5 |
+| P3 & P4 Bagnaia | €2.50 per hour (1st and 2nd hour) | €2 per hour | €15 | €5 |
+
+*Rates from the [town council's parking page](https://www.comune.sangimignano.si.it/it/page/1370), updated 4 December 2026, which also shows free spaces in real time.*
 
 **Tip:** In peak season, the southern car parks fill first. If you are coming at midday on a summer weekend, the northern ones are more likely to have space.
 
@@ -111,7 +119,7 @@ San Gimignano's historic centre is a **ZTL** (*zona a traffico limitato*). Entry
 
 - **Visitors:** park in P1–P4 and walk in.
 - **Hotel guests inside the walls:** ask your hotel to register your number plate before you arrive, and ask which gate to use.
-- **Satnav:** do not follow it blindly through a gate. It does not know about the ZTL.
+- **Satnav:** follow the ZTL signs, even if your satnav suggests driving in.
 
 ## From Rome
 
@@ -152,7 +160,7 @@ You can see [San Gimignano day trips and tours on GetYourGuide](https://www.gety
 
 San Gimignano is a walking town. From Porta San Giovanni to Porta San Matteo is a short walk along the main streets, uphill at first.
 
-- **On foot:** the only way to see the old town. Stone streets, some steep sections.
+- **On foot:** the old town is best explored on foot; the streets are stone-paved and steep in places.
 - **City minibuses:** small municipal buses link the car parks and stops around the walls, useful for anyone with limited mobility.
 - **Taxis:** available from Poggibonsi station if you miss a bus; book ahead in the evening.
 

@@ -120,6 +120,16 @@ section.land{padding:46px 0;border-bottom:1px solid var(--line)}section.land h2{
 .final{background:linear-gradient(135deg,#a4572f,#7a3f20);color:#fff;text-align:center;padding:56px 0}
 .final h2{color:#fff;margin-top:0}.final p{color:#f6e9dd;max-width:46ch;margin:0 auto 1em}.final .btn{background:#fff;color:var(--brand-d)}
 @media(max-width:760px){.product-card{grid-template-columns:1fr}.product-card .pc-img{min-height:0;max-height:260px}.authorbox{flex-direction:column;align-items:center;text-align:center}.hero{padding:56px 0 48px}.hsub{font-size:17px}.hbtns2 .btn{width:100%;margin:5px 0}}
+/* v3: interleaved landing */
+.btn.big{font-size:18px;padding:16px 30px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:18px 0}
+.fact{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:12px 14px}.fk{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}.fv{font-weight:600;margin-top:4px;line-height:1.35}
+a.stop{display:block;color:inherit;text-decoration:none;transition:transform .15s,box-shadow .15s}a.stop:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.08)}
+.partner.inline{display:grid;grid-template-columns:220px 1fr;margin:26px 0;align-items:stretch}.partner.inline img{height:100%;aspect-ratio:auto;min-height:150px}
+.p-body{padding:16px 18px}.plabel{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}.partner h3{margin:.25em 0}.partner .meta{font-size:14px;color:var(--muted);margin-bottom:.7em}
+.memo{background:#fff;border:2px solid var(--brand);border-radius:14px;padding:6px 26px 14px}
+.tour{padding:0;overflow:hidden;background:#fff;display:flex;flex-direction:column}.tour img{aspect-ratio:3/2;object-fit:cover;width:100%}.t-body{padding:16px 18px 20px}.tour p{margin:.3em 0 .5em}
+@media(max-width:760px){.partner.inline{grid-template-columns:1fr}.partner.inline img{min-height:0;aspect-ratio:16/10}.btn.big{width:100%}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://sangimignanoguide.com/how-to-get-to-san-gimignano/#article", "headline": "How to Get to San Gimignano from Florence, Siena and Pisa", "description": "How to get to San Gimignano from Florence, Siena and Pisa by bus, train or car. Where to change in Poggibonsi, where to park (P1–P4) and how to avoid ZTL fines.", "inLanguage": "en", "url": "https://sangimignanoguide.com/how-to-get-to-san-gimignano/", "mainEntityOfPage": "https://sangimignanoguide.com/how-to-get-to-san-gimignano/", "image": "https://sangimignanoguide.com/img/skyline-1536.webp", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Person", "name": "Eugene", "worksFor": {"@type": "Organization", "name": "TouringBee"}}, "publisher": {"@type": "Organization", "name": "TouringBee", "url": "https://touringbee.com/", "logo": {"@type": "ImageObject", "url": "https://sangimignanoguide.com/favicon-180.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sangimignanoguide.com/"}, {"@type": "ListItem", "position": 2, "name": "How to Get to San Gimignano from Florence, Siena and Pisa", "item": "https://sangimignanoguide.com/how-to-get-to-san-gimignano/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there a train station in San Gimignano?", "acceptedAnswer": {"@type": "Answer", "text": "No. The nearest station is Poggibonsi–San Gimignano, about 12 km away, connected by bus 130."}}, {"@type": "Question", "name": "Is there a direct bus from Florence to San Gimignano?", "acceptedAnswer": {"@type": "Answer", "text": "No. Take bus 131 to Poggibonsi and change to bus 130. The whole trip takes about 1.5 hours."}}, {"@type": "Question", "name": "How long does it take to get from Florence to San Gimignano?", "acceptedAnswer": {"@type": "Answer", "text": "About an hour by car, or about 1.5 hours by bus or train via Poggibonsi."}}, {"@type": "Question", "name": "Where do you park in San Gimignano?", "acceptedAnswer": {"@type": "Answer", "text": "In one of the four car parks outside the walls: P1 Giubileo and P2 Montemaggio on the south side, P3 and P4 Bagnaia on the north side."}}, {"@type": "Question", "name": "Can you drive into San Gimignano?", "acceptedAnswer": {"@type": "Answer", "text": "No, unless you have authorisation. The historic centre is a camera-controlled limited-traffic zone. Hotel guests should ask their hotel to register their number plate."}}, {"@type": "Question", "name": "Can you visit San Gimignano and Siena in one day?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, especially by car. By public transport it is possible but tight, because both routes go through Poggibonsi."}}, {"@type": "Question", "name": "Where does bus 130 stop in San Gimignano?", "acceptedAnswer": {"@type": "Answer", "text": "Near Porta San Giovanni, the southern gate, and at stops around the walls. Porta San Giovanni is the natural place to start a visit."}}]}]}</script>
 </head>
@@ -149,7 +159,7 @@ section.land{padding:46px 0;border-bottom:1px solid var(--line)}section.land h2{
 <div class="wrap prose">
 <details class="toc"><summary>On this page</summary><ol><li><a href="#at-a-glance">At a glance</a></li><li><a href="#from-florence-by-bus">From Florence by bus</a></li><li><a href="#from-florence-by-train-bus">From Florence by train + bus</a></li><li><a href="#from-siena">From Siena</a></li><li><a href="#from-pisa">From Pisa</a></li><li><a href="#by-car">By car</a></li><li><a href="#from-rome">From Rome</a></li><li><a href="#from-the-airports">From the airports</a></li><li><a href="#luggage-and-accessibility">Luggage and accessibility</a></li><li><a href="#organised-day-trips">Organised day trips</a></li><li><a href="#getting-around-once-you-arrive">Getting around once you arrive</a></li><li><a href="#which-way-should-you-come">Which way should you come?</a></li><li><a href="#practical-tips">Practical tips</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#faq">FAQ</a></li><li><a href="#continue-exploring">Continue exploring</a></li><li><a href="#you-re-at-the-gate">You&#x27;re at the gate</a></li></ol></details>
 <div class="quick"><p><strong>Quick answer:</strong> San Gimignano has no train station. From <strong>Florence</strong>, take bus <strong>131</strong> from the bus station near Santa Maria Novella to <strong>Poggibonsi</strong> (about an hour), then bus <strong>130</strong> to <strong>Porta San Giovanni</strong> (about 25–30 minutes); or take a regional train to Poggibonsi and the same bus 130. By <strong>car</strong>, it is about an hour from Florence and 40–45 minutes from Siena; park outside the walls in <strong>P1–P4</strong>, because the old town is a camera-controlled <strong>ZTL</strong>.</p></div>
-<p>San Gimignano is easy to reach once you know that everything goes through Poggibonsi, the town in the valley below. There is no direct bus from Florence, which surprises a lot of first-time visitors, and the car parks are outside the walls, which surprises a lot of drivers.</p>
+<p>San Gimignano is easy to reach once you know that almost every public-transport route goes through Poggibonsi, the town in the valley below. There is no direct bus from Florence, which surprises a lot of first-time visitors, and the car parks are outside the walls, which surprises a lot of drivers.</p>
 <p>This page covers every practical way to get there: public transport from Florence, Siena and Pisa, driving and parking, the limited-traffic zone, and organised day trips. The bus and the car parks both leave you near Porta San Giovanni, which is also where our <a target="_blank" rel="noopener" class="bokunButton inlinebuy" href="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341" data-src="https://widgets.bokun.io/online-sales/3108d9b6-0226-4eb4-bcd9-02932d672530/experience/1065341?partialView=1">San Gimignano audio walk</a> begins, so you can start the moment you arrive. For everything else about the trip, see our <a href="/">complete guide to San Gimignano</a>.</p>
 <p><em>Routes and rules checked in December 2026. Timetables change seasonally; check the operator's site before you travel.</em></p>
 
@@ -188,7 +198,7 @@ section.land{padding:46px 0;border-bottom:1px solid var(--line)}section.land h2{
 </tr>
 <tr>
 <td><strong>Siena</strong></td>
-<td>Bus or train → Poggibonsi → bus 130</td>
+<td>Bus 130 (some runs from Siena), or train → Poggibonsi → bus 130</td>
 <td>~1 h 15 min</td>
 <td>~40–45 min</td>
 </tr>
@@ -236,10 +246,12 @@ section.land{padding:46px 0;border-bottom:1px solid var(--line)}section.land h2{
 </tr>
 </tbody>
 </table></div>
-<p><strong>Tips:</strong>
-- Tickets for regional buses are cheap and sold at the bus station; you do not need to book ahead.
-- Check the <strong>return times</strong> before you start exploring. Evening services back to Poggibonsi are less frequent.
-- Timetables are published by Autolinee Toscane (at-bus.it). Weekend and holiday timetables differ.</p>
+<p><strong>Tips:</strong></p>
+<ul>
+<li>Tickets for regional buses are cheap and sold at the bus station; you do not need to book ahead.</li>
+<li>Check the <strong>return times</strong> before you start exploring. Evening services back to Poggibonsi are less frequent.</li>
+<li>Timetables are published by Autolinee Toscane (at-bus.it). Weekend and holiday timetables differ.</li>
+</ul>
 <h2 id="from-florence-by-train-bus">From Florence by train + bus</h2>
 <ol>
 <li><strong>Regional train</strong> from Firenze Santa Maria Novella to <strong>Poggibonsi–San Gimignano</strong> station, on the line towards Siena (some services require a change at Empoli).</li>
@@ -249,10 +261,10 @@ section.land{padding:46px 0;border-bottom:1px solid var(--line)}section.land h2{
 <p><strong>Bus or train from Florence?</strong> The journey time is similar. The train is more comfortable and more predictable in traffic; the bus is simpler if you are already near the bus station.</p>
 
 <h2 id="from-siena">From Siena</h2>
-<p>The route also goes through Poggibonsi.</p>
 <ul>
-<li><strong>By bus or train to Poggibonsi</strong>, then <strong>bus 130</strong> to San Gimignano.</li>
-<li>Allow around 1 hour 15 minutes including the change.</li>
+<li><strong>Bus 130.</strong> The Autolinee Toscane line links Siena, Poggibonsi and San Gimignano; some runs start in Siena, others need a change in Poggibonsi. Timetables changed on 7 December 2026, so check your run on <a href="https://www.at-bus.it/it" target="_blank" rel="noopener">at-bus.it</a>.</li>
+<li><strong>By train to Poggibonsi</strong>, then bus 130.</li>
+<li>With a change, allow around 1 hour 15 minutes.</li>
 <li><strong>By car,</strong> it is about 40–45 minutes on the Siena–Florence road, exiting at Poggibonsi.</li>
 </ul>
 <h2 id="from-pisa">From Pisa</h2>
@@ -305,14 +317,49 @@ section.land{padding:46px 0;border-bottom:1px solid var(--line)}section.land h2{
 </tr>
 </tbody>
 </table></div>
-<p>All are a short walk from the gates. Pay at the machine before returning to your car; machines take cash and cards. Tariffs differ by car park and change by season, so check the board on arrival. Some car parks give a small discount if you show a Civic Museums ticket.</p>
+<p>All are a short walk from the gates. Pay at the machine before returning to your car; machines take cash and cards. Rates differ by car park: P1 is the cheapest and closest to Porta San Giovanni, where our audio walk starts.</p>
+<div class="tablewrap"><table class="cmp">
+<thead>
+<tr>
+<th>Car park</th>
+<th>First hours</th>
+<th>After that</th>
+<th>Max for the first 24 h</th>
+<th>Night (20:00–08:00)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P1 Giubileo</td>
+<td>€2.50 per hour (1st and 2nd hour)</td>
+<td>€1.50 per hour</td>
+<td>€8</td>
+<td>€1</td>
+</tr>
+<tr>
+<td>P2 Montemaggio</td>
+<td>€3 first hour, €2.50 second</td>
+<td>€2 per hour</td>
+<td>€15</td>
+<td>€5</td>
+</tr>
+<tr>
+<td>P3 &amp; P4 Bagnaia</td>
+<td>€2.50 per hour (1st and 2nd hour)</td>
+<td>€2 per hour</td>
+<td>€15</td>
+<td>€5</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Rates from the <a href="https://www.comune.sangimignano.si.it/it/page/1370" target="_blank" rel="noopener">town council's parking page</a>, updated 4 December 2026, which also shows free spaces in real time.</em></p>
 <p><strong>Tip:</strong> In peak season, the southern car parks fill first. If you are coming at midday on a summer weekend, the northern ones are more likely to have space.</p>
 <h3>The ZTL: do not drive into the old town</h3>
 <p>San Gimignano's historic centre is a <strong>ZTL</strong> (<em>zona a traffico limitato</em>). Entry is controlled by cameras at the gates, and new rules came into force on <strong>1 May 2026</strong>. If you drive through a gate without authorisation, a fine is sent to the car's registered owner, which for a rental car means the rental company, which will pass it on to you with a fee.</p>
 <ul>
 <li><strong>Visitors:</strong> park in P1–P4 and walk in.</li>
 <li><strong>Hotel guests inside the walls:</strong> ask your hotel to register your number plate before you arrive, and ask which gate to use.</li>
-<li><strong>Satnav:</strong> do not follow it blindly through a gate. It does not know about the ZTL.</li>
+<li><strong>Satnav:</strong> follow the ZTL signs, even if your satnav suggests driving in.</li>
 </ul>
 <h2 id="from-rome">From Rome</h2>
 <p>San Gimignano is a long day trip from Rome and works better as part of a Tuscany stay.</p>
@@ -360,7 +407,7 @@ section.land{padding:46px 0;border-bottom:1px solid var(--line)}section.land h2{
 <h2 id="getting-around-once-you-arrive">Getting around once you arrive</h2>
 <p>San Gimignano is a walking town. From Porta San Giovanni to Porta San Matteo is a short walk along the main streets, uphill at first.</p>
 <ul>
-<li><strong>On foot:</strong> the only way to see the old town. Stone streets, some steep sections.</li>
+<li><strong>On foot:</strong> the old town is best explored on foot; the streets are stone-paved and steep in places.</li>
 <li><strong>City minibuses:</strong> small municipal buses link the car parks and stops around the walls, useful for anyone with limited mobility.</li>
 <li><strong>Taxis:</strong> available from Poggibonsi station if you miss a bus; book ahead in the evening.</li>
 </ul>
@@ -446,7 +493,7 @@ section.land{padding:46px 0;border-bottom:1px solid var(--line)}section.land h2{
 <footer><div class="wrap"><div class="fcols">
 <div><div class="fbrand">San Gimignano<span>Guide</span></div><p class="small">A TouringBee project</p></div>
 <div><h3>Explore</h3><a href="/san-gimignano-self-guided-walking-tour/">The audio guide</a><a href="/guides/">All guides</a><a href="https://touringbee.com/shop-tbee/" target="_blank" rel="noopener">All TouringBee tours</a></div>
-<div><h3>Legal</h3><a href="/privacy-policy">Privacy Policy</a><a href="https://touringbee.com/terms-and-conditions-of-use/" target="_blank" rel="noopener">Terms of Use</a><a href="/affiliate-disclosure">Affiliate Disclosure</a></div>
+<div><h3>Legal</h3><a href="/privacy-policy">Privacy Policy</a><a href="https://touringbee.com/terms-and-conditions-of-use/" target="_blank" rel="noopener">Terms of Use</a><a href="/affiliate-disclosure">Affiliate Disclosure</a><a href="#" onclick="if(window.zaraz&&zaraz.showConsentModal){zaraz.showConsentModal();}return false;">Cookie settings</a></div>
 <div><h3>Contact</h3><a href="mailto:info@touringbee.com">info@touringbee.com</a><a href="https://www.instagram.com/touringbeeapp" target="_blank" rel="noopener">Instagram</a></div>
 <div><h3>Languages</h3><a href="/">English</a><a href="/ru/">Русский</a></div>
 </div>

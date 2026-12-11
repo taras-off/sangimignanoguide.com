@@ -51,7 +51,7 @@ Here is what changes with a guide in your ears:
 
 **You can leave the main line.** The two main streets carry almost all the foot traffic. The walk uses them, but it also takes you along the walls and up to the fortress, where you suddenly have space and a view.
 
-**You set the pace.** A group tour gives you 90 minutes on the guide's schedule. An audio walk lets you start at 8:30 before the coaches, pause for coffee in Piazza della Cisterna, or do half now and half after lunch.
+**You set the pace.** A group tour runs on the guide's schedule. An audio walk lets you start at 8:30 before the coaches, pause for coffee in Piazza della Cisterna, or do half now and half after lunch.
 
 **It works where your phone signal might not.** Download the tour on Wi-Fi before you arrive and the map, GPS and stories all run offline.
 
@@ -61,7 +61,7 @@ While researching this route, what stood out was how quickly the crowd thins onc
 
 ## The route: from Porta San Giovanni to the Rocca
 
-We do not publish the stop-by-stop route here. The order, the turns and the stories are what you pay for. But here is what the walk covers, in broad strokes, so you know what to expect.
+The detailed route and the connected story are in the app, where the stops come in the right order and the stories build on each other. Here is what the walk covers, in broad strokes.
 
 | Section | Where you are | What it is about |
 |---|---|---|
@@ -78,7 +78,7 @@ Stories do not play automatically. You start each one when you are standing in t
 
 ---
 
-## Three things to notice on any walk
+## Details to notice on any walk
 
 Whether or not you use our guide, these details are easy to miss and change how the town reads.
 
@@ -86,7 +86,7 @@ Whether or not you use our guide, these details are easy to miss and change how 
 
 **Towers in pairs.** Some families built twin towers side by side. The two Salvucci towers near Piazza del Duomo are the best-known example. When you notice one pair, you start seeing the town as a map of rival households rather than a random cluster.
 
-**The height limit you can see.** The Torre Grossa, finished in 1311 and 54 metres tall, belonged to the town, not to a family. According to UNESCO's description of the site, the town authorities banned anyone from building higher once it stood. Look at the skyline from the Rocca and you can see the result: the civic tower still wins.
+**The height limit you can see.** The Torre Grossa, finished in 1311 and 54 metres tall, belonged to the town, not to a family. As early as the 13th century the commune capped the height of private towers, and the town's own tower was meant to stay above the families'. Look at the skyline from the Rocca and you can see the result: the civic tower still wins.
 
 | Detail | Where to look | What it tells you |
 |---|---|---|
@@ -101,7 +101,7 @@ The audio walk adds the people and the stories behind these details. But even on
 
 ## How it fits with the San Gimignano Pass
 
-The audio walk and the San Gimignano Pass do different jobs, and most people who want to see the town properly use both.
+The audio walk and the San Gimignano Pass do different jobs, and they combine easily.
 
 | | San Gimignano Pass | TouringBee audio walk |
 |---|---|---|
@@ -118,20 +118,20 @@ Prices, opening hours and the best way to book the Pass are on our [San Gimignan
 
 ## A sample half day with the audio walk
 
-This is a plan, not a route. It shows how the pieces fit together on a typical visit.
+This is a plan, not a route. It shows how the pieces fit together on a typical weekday. On Sundays the Duomo opens only at 12:30, so visit it after lunch. In winter the civic museums open at 11:00, and from 11 January to 28 February 2027 the town hall and tower are closed.
 
 | Time | What you do |
 |---|---|
 | 09:00 | Arrive at P1 or P2 parking, or bus 130 to Porta San Giovanni |
 | 09:15 | Start the audio walk at the gate |
 | 10:00 | Reach the central piazzas before most groups arrive |
-| 10:15 | Pause the walk: Palazzo Comunale and the Torre Grossa with your Pass |
-| 11:15 | Duomo interior (with its own audio guide for the frescoes) |
+| 10:15 | Pause the walk: the Duomo, with its own audio guide for the frescoes |
+| 11:00 | Palazzo Comunale and the Torre Grossa with a Civic Museums ticket or the Pass |
 | 12:00 | Pick the walk up again towards the Rocca |
 | 12:30 | Finish at the fortress; tasting at the Vernaccia wine centre if open |
 | 13:00 | Lunch away from the main piazzas |
 
-If you are arriving later, reverse it: museums first while it is busy, then the walk from about 16:00, when the lanes start to empty. Our [how to visit San Gimignano](/how-to-visit-san-gimignano/) page has full-day and overnight versions.
+If you are arriving later, reverse it: museums first while it is busy, then the walk towards evening, when the lanes start to empty. Our [how to visit San Gimignano](/how-to-visit-san-gimignano/) page has full-day and overnight versions.
 
 ---
 
@@ -163,7 +163,7 @@ If transport is your main problem, a day trip from Florence that includes San Gi
 
 ## Practical tips for the walk
 
-- **Start before 10:00 or after 16:00.** The lanes are quieter, and the stories are easier to hear.
+- **Start before 10:00 or after 17:00.** The lanes are quieter, and the stories are easier to hear.
 - **Charge your phone.** GPS and screen use add up over a few hours; a small power bank is worth carrying.
 - **Wear shoes with grip.** The stone is smooth and some streets are steep.
 - **Plan your tower climb.** The Torre Grossa stairs are narrow and get busy at midday.
@@ -172,7 +172,7 @@ If transport is your main problem, a day trip from Florence that includes San Gi
 
 ## Common mistakes
 
-1. **Expecting the guide to replace the Pass.** It does not include entry. You need the San Gimignano Pass to go inside.
+1. **Expecting the guide to replace an entry ticket.** It does not include entry: the tower needs the Civic Museums ticket (€10), the Duomo its own ticket (€7), or both with the San Gimignano Pass (€15).
 2. **Treating "1 hour" as the whole visit.** That is the audio. Your visit will be longer.
 3. **Starting at the top.** The story builds from the southern gate. Starting at the Rocca works, but it reads backwards.
 4. **Downloading on the hill.** Mobile data can be patchy and slow at busy times. Download on Wi-Fi.
@@ -192,7 +192,7 @@ The TouringBee audio guide has 15 stops and about an hour of audio. On foot, wit
 At Porta San Giovanni, the southern gate, close to the P1 and P2 car parks and the bus stop for line 130. It ends at the ruins of the Rocca di Montestaffoli.
 
 **Does the audio guide include tickets?**
-No. It covers the town outside. To enter the Duomo, the civic museums and the tower, you need the San Gimignano Pass (€15 adults in 2026).
+No. It covers the town outside. To climb the tower you need the Civic Museums ticket (€10), for the Duomo its own ticket (€7), or both with the San Gimignano Pass (€15).
 
 **Does it work without internet?**
 Yes. Once you download the tour in the app, the map, GPS and audio all work offline.

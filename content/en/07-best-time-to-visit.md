@@ -10,7 +10,7 @@ verified: "Event dates and closures checked December 2026"
 
 # Best Time to Visit San Gimignano: Season, Day and Hour
 
-**Quick answer:** The best months to visit San Gimignano are **April–May and late September–October**: mild weather, green or golden hills, and fewer visitors than in summer. But the hour matters more than the month. Most visitors are day-trippers who arrive around 10:00–11:00 and leave by mid-afternoon, so being in town **before 10:00 or after 16:30** makes the biggest difference in any season. Weekdays are calmer than weekends, and an overnight stay gives you both quiet ends of the day.
+**Quick answer:** The best months to visit San Gimignano are **April–May and late September–October**: mild weather, green or golden hills, and fewer visitors than in summer. But the hour matters more than the month. Most visitors are day-trippers who arrive around 10:00–11:00 and leave by mid-afternoon, so being in town **before 10:00 or after 17:00** makes the biggest difference in any season. Weekdays are calmer than weekends, and an overnight stay gives you both quiet ends of the day.
 
 San Gimignano is a small town with a very large number of visitors. Its mayor puts the figure at more than 3.5 million a year, against around 7,400 residents, and an analysis for the town found that in 2022 more than nine in ten visitors left the same day. That imbalance means the town's mood changes hour by hour in a way that bigger cities do not.
 
@@ -22,7 +22,7 @@ This page breaks down the best time to visit by season, month, day of the week a
 
 | If you want… | Go in… | At… |
 |---|---|---|
-| The best balance | April–May, late September–October | Before 10:00 or after 16:30 |
+| The best balance | April–May, late September–October | Before 10:00 or after 17:00 |
 | The fewest people | November–March (avoid closure dates) | Weekdays |
 | Long evenings | June–August | After 17:00 |
 | The grape harvest | Late September–October | Any time |
@@ -38,11 +38,11 @@ This page breaks down the best time to visit by season, month, day of the week a
 | **07:30–09:30** | Empty streets, delivery vans, cafés opening, long shadows across the piazzas |
 | **10:00–11:00** | Coach groups arriving from Florence and Siena; the Duomo opens |
 | **11:00–15:00** | Peak: queues for gelato and the tower, Via San Giovanni at its fullest |
-| **15:00–16:30** | Groups heading back to the coaches |
-| **16:30–19:00** | Quiet again; warm light on the towers; museums still open in summer |
-| **Evening** | Locals, hotel guests and diners; the town at its most atmospheric |
+| **15:00–17:00** | Groups heading back to the coaches |
+| **17:00–19:00** | Quiet again; warm light on the towers; April–October the museums stay open until 19:30 |
+| **Evening** | Locals, hotel guests and diners; the town at its most beautiful |
 
-On a busy morning, local reporters counted 23 tour coaches at the parking bridge by 10:00. You do not need to avoid the middle of the day entirely; just spend it in the right places. The Duomo, the Palazzo Comunale, the Rocca garden and the northern lanes all stay calmer than the main street.
+Local press has described days with more than twenty coaches at the car parks by 10 o'clock; that is a peak day, not a typical one. You do not need to avoid the middle of the day entirely; just spend it in the right places. The Duomo, the Palazzo Comunale, the Rocca garden and the northern lanes all stay calmer than the main street.
 
 If you are coming as a day trip, try to arrive by 9:30. If you are driving or staying nearby, an afternoon-into-evening visit is often the best of all.
 
@@ -52,17 +52,17 @@ If you are coming as a day trip, try to arrive by 9:30. If you are driving or st
 
 | Month | Weather | Crowds | Notes |
 |---|---|---|---|
-| January | Cold, often grey | Lowest | Duomo closed 15–31 Jan; San Gimignano Pass not on sale 11 Jan–28 Feb 2027 |
+| January | Cold, often grey | Lowest | Town hall and tower closed 11 Jan–28 Feb 2027; Duomo closed from 16 Jan |
 | February | Cold | Low | Pass not on sale (2027); town and audio walk unaffected |
 | March | Cool, variable | Low–medium | Duomo closed 12 March; spring begins in the hills |
 | April | Mild | Medium–high | Easter and 25 April are busy; good light |
 | May | Warm | High | 1 May holiday; one of the best months for walking |
-| June | Warm to hot | High | Ferie delle Messi medieval festival (19–21 June in 2026) |
+| June | Warm to hot | High | Ferie delle Messi medieval festival (19–21 June in 2026; 2027 dates not yet announced) |
 | July | Hot | Very high | Go early or late; evening events |
 | August | Hot | Very high | Ferragosto (15 August) is a peak Italian holiday |
 | September | Warm | High | Harvest begins; still busy |
 | October | Mild | Medium | Harvest, autumn colour, fewer groups |
-| November | Cool, rainy | Low | Duomo closed 15–30 Nov; Christmas events begin at month end |
+| November | Cool, rainy | Low | Museums 11:00–17:30; Christmas events begin at month end |
 | December | Cold | Low (busier at holidays) | Christmas lights and events; Duomo closed 25 Dec |
 
 *Event and closure dates checked in December 2026 on the town's and the cathedral's official sites. Check again for your year.*
@@ -81,14 +81,14 @@ Spring is the favourite of many visitors for good reason. The hills around the t
 
 Summer is the busiest and hottest time. It is also the season of long evenings, open-air events and the medieval festival.
 
-- **Ferie delle Messi.** A medieval re-enactment organised by the Cavalieri di Santa Fina association, with a market, parades, archery at the Rocca and a tournament. In 2026 it ran from 19 to 21 June.
+- **Ferie delle Messi.** A medieval re-enactment organised by the Cavalieri di Santa Fina association, with a market, parades, archery at the Rocca and a tournament. In 2026 it ran from 19 to 21 June; check the 2027 dates with the organisers nearer the summer.
 - **Accade d'Estate.** The town's summer programme ran from 2 June to the end of September in 2026, with more than 80 events in the town and its villages.
 
 **How to do summer well:** be in town by 9:00, retreat inside the museums or to lunch in the middle of the day, and come back out after 17:00. Carry water up the tower.
 
 ## Autumn (September–October)
 
-Autumn is the second sweet spot. September is still busy and warm, but October brings fewer groups and the grape harvest in the Vernaccia vineyards around the town. Vernaccia di San Gimignano was the first Italian wine to receive DOC status, in 1966, and autumn is a good time to taste it in the town or at the wine centre beside the Rocca.
+Autumn is the second sweet spot. September is still busy and warm, but October brings fewer groups and the grape harvest in the Vernaccia vineyards around the town. Vernaccia di San Gimignano was among the first Italian wines to receive DOC status, in 1966, and autumn is a good time to taste it in the town or at the wine centre beside the Rocca.
 
 **Best for:** wine, food, softer light and more space.
 
@@ -97,8 +97,10 @@ Autumn is the second sweet spot. September is still busy and warm, but October b
 Winter is the quietest time. Days are short and can be cold and grey, but you will often have the piazzas almost to yourself.
 
 **Watch for closures:**
-- The Duomo is closed **15–30 November**, **25 December**, **1 January**, **15–31 January** and **12 March**.
-- The official museums site says the San Gimignano Pass **cannot be bought from 11 January to 28 February 2027**.
+
+- The Duomo is closed **16 January – 15 February 2027**, **12 March** and **25 December**.
+- The Palazzo Comunale, Torre Grossa and Pinacoteca are closed **11 January – 28 February 2027**, and the Pass is not sold for those dates. Santa Chiara and San Lorenzo in Ponte stay open.
+- From November to March the civic museums open 11:00–17:30; from 26 December to 6 January, 10:30–18:30.
 - Civic Museum hours are shorter in winter.
 
 **Christmas:** from late November to the end of January, the town runs its Christmas programme, *Accade d'Inverno – Natale tra le torri*, with concerts, shows and family events (29 November 2026 to 31 January 2027). In past years it opened with the lighting of the tree in Piazza del Duomo.
@@ -128,7 +130,7 @@ If you can choose, a Tuesday to Thursday visit with an early start is the easies
 | The classic skyline shot | Late afternoon to sunset | Warm light from the west, from the Rocca |
 | Climbing the Torre Grossa | Early afternoon in winter, late afternoon in summer | Fewer people, better light |
 | Duomo frescoes | Weekday at 10:00 opening | Before groups |
-| The audio walk | Before 10:00 or after 16:30 | Easier to hear, easier to stop |
+| The audio walk | Before 10:00 or after 17:00 | Easier to hear, easier to stop |
 | Wine tasting | Afternoon | After the walk, before dinner |
 
 The audio walk runs from Porta San Giovanni to the Rocca, so an afternoon start puts you at the fortress for the evening light. More on how the walk works is on our [self-guided walking tour](/san-gimignano-self-guided-walking-tour/) page.
@@ -193,7 +195,7 @@ You can [compare hotels in and around San Gimignano on Booking.com](https://www.
 May and October are the best balance of weather and crowds. April and late September are close behind.
 
 **What time of day is best to visit San Gimignano?**
-Before 10:00 or after 16:30. Most day visitors arrive in the late morning and leave by mid-afternoon.
+Before 10:00 or after 17:00. Most day visitors arrive in the late morning and leave by mid-afternoon.
 
 **Is San Gimignano crowded?**
 At midday, especially from May to September, yes. The town is small and receives millions of visitors a year. Early mornings, evenings and the northern half of town are much calmer.
@@ -202,7 +204,7 @@ At midday, especially from May to September, yes. The town is small and receives
 Yes, if you mainly want to walk the town. It is quiet and atmospheric, but check the Duomo's closures and the museums' shorter hours.
 
 **When is the Ferie delle Messi festival?**
-In mid-June. In 2026 it was held from 19 to 21 June.
+In mid-June. In 2026 it was held from 19 to 21 June; the 2027 dates have not been announced yet.
 
 **Does San Gimignano have Christmas events?**
 Yes. The town's *Accade d'Inverno – Natale tra le torri* programme runs from late November to the end of January, with concerts and family events.
@@ -223,7 +225,7 @@ Yes. Tuesday to Thursday are usually the calmest days outside holiday periods.
 
 ## Pick the hour, then the month
 
-Almost every season has a good San Gimignano and a crowded one, and the difference is usually a few hours. Come early, stay late, or stay over, and walk the lanes while the coaches are somewhere else.
+In any season you can pick the hours when the streets are calmer, and the difference is usually a few hours. Come early, stay late, or stay over, and walk the lanes while the coaches are somewhere else.
 
 [Get the San Gimignano audio walk — €9.99](#audio)
 
