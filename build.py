@@ -120,6 +120,11 @@ T = {
  ),
 }
 
+from ui_i18n import T_EXTRA, ALT_EXTRA, MENU_EXTRA, QUICK, FAQ_H
+for _l, _d in T_EXTRA.items():
+    _d['d'] = list(_d['d'])
+    T[_l] = _d
+
 # image placement: (slug key, after H2 containing text) -> image
 IMG = {
  'skyline':  ('skyline-768.webp', 768, 512),
@@ -136,6 +141,7 @@ ALT = {
         'piazza': 'Площадь в старом городе Сан-Джиминьяно с башней', 'arch': 'Вид через каменную арку на башню в Сан-Джиминьяно',
         'skyline': 'Башни Сан-Джиминьяно над тосканскими холмами'},
 }
+ALT.update(ALT_EXTRA)
 # for each article: list of (h2 index after which to place image, image key). Placed next to related text only.
 PLACE = {
  '':  [(3, 'piazza'), (6, 'hill')],                                   # pillar: after "what to see", after "when to visit"
@@ -180,7 +186,9 @@ def parse(fn):
 def slugify(t):
     t = re.sub(r'<[^>]+>', '', t).lower()
     tr = str.maketrans({'а':'a','б':'b','в':'v','г':'g','д':'d','е':'e','ё':'e','ж':'zh','з':'z','и':'i','й':'y','к':'k','л':'l','м':'m','н':'n','о':'o','п':'p','р':'r','с':'s','т':'t','у':'u','ф':'f','х':'h','ц':'c','ч':'ch','ш':'sh','щ':'sch','ъ':'','ы':'y','ь':'','э':'e','ю':'yu','я':'ya'})
-    t = t.translate(tr)
+    t = t.translate(tr).replace('ł', 'l').replace('ß', 'ss')
+    import unicodedata
+    t = unicodedata.normalize('NFKD', t).encode('ascii', 'ignore').decode()
     return re.sub(r'[^a-z0-9]+', '-', t).strip('-')[:60]
 
 def text_of(h):
@@ -208,6 +216,7 @@ def transform(body_md, lang, slug):
         url = m.group(1)
         if 'bokun.io' in url: return m.group(0)
         sponsored = any(k in url for k in ('tiqets.com', 'getyourguide.com', 'booking.com', 'headout.com'))
+        url = localize_ota(url, lang)
         rel = 'noopener sponsored' if sponsored else 'noopener'
         return f'<a href="{url}" target="_blank" rel="{rel}"'
     h = re.sub(r'<a href="(https?://[^"]+)"', ext, h)
@@ -215,7 +224,7 @@ def transform(body_md, lang, slug):
     h = h.replace('<table>', '<div class="tablewrap"><table class="cmp">').replace('</table>', '</table></div>')
     h = re.sub(r'<thead>\s*<tr>\s*(<th>\s*</th>\s*)+</tr>\s*</thead>', '', h)   # empty header rows (key/value tables)
     # quick answer box: first paragraph starting with bold "Quick answer:"/"Коротко:"
-    h = re.sub(r'<p><strong>(Quick answer:|Коротко:)</strong>(.*?)</p>',
+    h = re.sub(r'<p><strong>(' + re.escape(QUICK[lang]) + r')</strong>(.*?)</p>',
                r'<div class="quick"><p><strong>\1</strong>\2</p></div>', h, count=1, flags=re.S)
     # H2 ids + ToC + FAQ
     toc = []
@@ -226,7 +235,7 @@ def transform(body_md, lang, slug):
     h = re.sub(r'<h2>(.*?)</h2>', hid, h)
     # FAQ: paragraphs "<strong>Q?</strong>\nA" inside the FAQ section
     faq = []
-    fm = re.search(r'(<h2 id="[^"]+">(FAQ|Вопросы и ответы)</h2>)(.*?)(?=<h2 )', h, re.S)
+    fm = re.search(r'(<h2 id="[^"]+">(' + re.escape(FAQ_H[lang]) + r')</h2>)(.*?)(?=<h2 )', h, re.S)
     if fm:
         block = fm.group(3); items = []
         for q, a in re.findall(r'<p><strong>(.*?)</strong>\s*(.*?)</p>', block, re.S):
@@ -245,9 +254,10 @@ def transform(body_md, lang, slug):
     h = ''.join(parts)
     if slug == 'things-to-see-in-san-gimignano':
         # put photos beside the sections they show
-        for marker, key in (('<h2 id="4-piazza-del-duomo">', 'duomo'), ('<h2 id="4-pyacca-del-duomo">', 'duomo'),
-                            ('<h2 id="3-piazza-della-cisterna">', 'arch'), ('<h2 id="3-pyacca-della-chisterna">', 'arch')):
-            if marker in h:
+        for num, key in (('4', 'duomo'), ('3', 'arch')):
+            mm = re.search(r'<h2 id="' + num + r'-[^"]*">', h)
+            if mm:
+                marker = mm.group(0)
                 fn, w, hh = IMG[key]
                 h = h.replace(marker, f'<figure><img src="/img/{fn}" width="{w}" height="{hh}" loading="lazy" decoding="async" alt="{ALT[lang][key]}"></figure>\n' + marker, 1)
     if slug:   # articles: the audio-guide block right after the introduction
@@ -380,7 +390,7 @@ def jsonld(lang, slug, title, desc, h1, faq, crumbs, is_pillar):
     if faq:
         g.append({"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]})
     if is_pillar:
-        g.append({"@type": "Product", "name": "San Gimignano self-guided audio walk" if lang == 'en' else "Аудиопрогулка по Сан-Джиминьяно",
+        g.append({"@type": "Product", "name": T[lang]['pc_title'],
                   "description": T[lang]['card_p'], "image": BASE + "/img/hill-olives-1024.webp", "sku": "tuscanyt1",
                   "brand": {"@type": "Brand", "name": "TouringBee"},
                   "offers": {"@type": "Offer", "price": "9.99", "priceCurrency": "EUR", "availability": "https://schema.org/InStock",
@@ -392,7 +402,7 @@ def landing(lang, bodyhtml, toc):
     t = T[lang]
     root = path_for(lang, '')
     chips = ''.join(f'<div>{ICON[i]} {c}</div>' for i, c in zip(CHIP_ICONS, t['chips']))
-    m = re.search(r'<h2 id="[^"]+">(FAQ|Вопросы и ответы)</h2>', bodyhtml)
+    m = re.search(r'<h2 id="[^"]+">(' + re.escape(FAQ_H[lang]) + r')</h2>', bodyhtml)
     main_part, tail = (bodyhtml[:m.start()], bodyhtml[m.start():]) if m else (bodyhtml, '')
     parts = re.split(r'(?=<h2 id=)', main_part)
     # parts: 0 intro, 1 at a glance, 2 why, 3 what to see, 4 tickets, 5 how long, 6 when, 7 before you go,
@@ -542,6 +552,16 @@ MENU_LABEL = {
         'san-gimignano-guided-vs-self-guided-tour': 'С гидом или самостоятельно', 'best-time-to-visit-san-gimignano': 'Когда ехать',
         'how-to-get-to-san-gimignano': 'Как добраться'},
 }
+
+MENU_LABEL.update(MENU_EXTRA)
+
+def localize_ota(url, lang):
+    """Point partner links at the reader's language version."""
+    if lang == 'en': return url
+    url = re.sub(r'(https://www\.getyourguide\.com/)(?![a-z]{2}-[a-z]{2}/)', rf'\g<1>{lang}-{lang}/', url)
+    url = re.sub(r'(https://www\.tiqets\.com/)en/', rf'\g<1>{lang}/', url)
+    url = re.sub(r'(https://www\.booking\.com/[^?"]*?)(?:\.[a-z]{2})?\.html', rf'\1.{lang}.html', url)
+    return url
 
 def main():
     arts_by_lang = {}
