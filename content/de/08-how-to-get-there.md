@@ -86,7 +86,7 @@ Mit dem Auto sind Sie in San Gimignano am flexibelsten, besonders in Kombination
 
 **Ab Siena:** Dieselbe Straße nach Norden bis Poggibonsi, dann der Beschilderung folgen. Etwa 40–45 Minuten.
 
-Brauchen Sie ein Auto für die weitere Reise, vergleichen Sie Mietwagen bei [Booking.com Cars](https://www.booking.com/cars/index.html?aid=1437498), auch mit Abholung an den Flughäfen Florenz und Pisa.
+Brauchen Sie ein Auto für die weitere Reise, vergleichen Sie Mietwagen bei [Booking.com Cars](https://www.booking.com/cars/index.html?aid=1437498&label=sangimignanoguide), auch mit Abholung an den Flughäfen Florenz und Pisa.
 
 ### Wo Sie parken
 

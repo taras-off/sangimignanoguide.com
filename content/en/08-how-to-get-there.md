@@ -88,7 +88,7 @@ Driving is the most flexible way to see San Gimignano, especially if you are com
 
 **From Siena:** the same road north to Poggibonsi, then follow the signs. About 40–45 minutes.
 
-If you need a car for the wider trip, you can compare rentals on [Booking.com Cars](https://www.booking.com/cars/index.html?aid=1437498), including pick-up at Florence and Pisa airports.
+If you need a car for the wider trip, you can compare rentals on [Booking.com Cars](https://www.booking.com/cars/index.html?aid=1437498&label=sangimignanoguide), including pick-up at Florence and Pisa airports.
 
 ### Where to park
 

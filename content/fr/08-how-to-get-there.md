@@ -84,7 +84,7 @@ La voiture est la façon la plus souple de voir San Gimignano, surtout si vous l
 
 **Depuis Sienne :** la même voie vers le nord jusqu’à Poggibonsi, puis les panneaux. Environ 40–45 minutes.
 
-Besoin d’une voiture pour le reste du voyage ? Comparez les locations sur [Booking.com Cars](https://www.booking.com/cars/index.html?aid=1437498), y compris avec prise en charge aux aéroports de Florence et de Pise.
+Besoin d’une voiture pour le reste du voyage ? Comparez les locations sur [Booking.com Cars](https://www.booking.com/cars/index.html?aid=1437498&label=sangimignanoguide), y compris avec prise en charge aux aéroports de Florence et de Pise.
 
 ### Où se garer
 

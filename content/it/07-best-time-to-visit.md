@@ -164,7 +164,7 @@ Se le vedi tutte e tre, la logica delle stagioni è la stessa, quella degli orar
 
 Se vuoi San Gimignano al suo meglio, passare una notte è la mossa più efficace. I gitanti ripartono, si accendono le luci lungo Via San Matteo e la mattina dopo hai le strade prima dei pullman. Visto che quasi tutti arrivano e ripartono in giornata, chi dorme qui si gode entrambi i capi tranquilli della giornata.
 
-Puoi [confrontare gli hotel a San Gimignano e dintorni su Booking.com](https://www.booking.com/searchresults.html?ss=San+Gimignano&dest_id=-127559&dest_type=city&aid=1437498). Dentro le mura, concorda prima con l’albergo l’accesso in auto per via della ZTL.
+Puoi [confrontare gli hotel a San Gimignano e dintorni su Booking.com](https://www.booking.com/searchresults.html?ss=San+Gimignano&dest_id=-127559&dest_type=city&aid=1437498&label=sangimignanoguide). Dentro le mura, concorda prima con l’albergo l’accesso in auto per via della ZTL.
 
 ---
 

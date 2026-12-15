@@ -7,7 +7,7 @@ IMGS_D = ['walls-gate-800.webp', 'arch-lane-800.webp', 'piazza-wide-800.webp', '
 
 TIQ = 'https://www.tiqets.com/{l}/san-gimignano-attractions-c104921/tickets-for-san-gimignano-pass-p974610/?partner=touringbee_limited-180893&amp;tq_campaign=sangimignanoguide'
 GYG = 'https://www.getyourguide.com/{l}-{l}/san-gimignano-l527/?partner_id=0M4BUCG&amp;utm_medium=travel_agent'
-BKG = 'https://www.booking.com/searchresults.{l}.html?ss=San+Gimignano&amp;dest_id=-127559&amp;dest_type=city&amp;aid=1437498'
+BKG = 'https://www.booking.com/searchresults.{l}.html?ss=San+Gimignano&amp;dest_id=-127559&amp;dest_type=city&amp;aid=1437498&amp;label=sangimignanoguide'
 
 T_EXTRA = {
  'es': dict(brand_a='San Gimignano', brand_b='Guide', guides='Guías', all_guides='Todas las guías',

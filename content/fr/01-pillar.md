@@ -156,7 +156,7 @@ Pas de gare à San Gimignano.
 
 Pas de bus direct depuis Florence. Les horaires d’Autolinee Toscane ont changé le 7 décembre 2026 : vérifiez votre correspondance sur [at-bus.it](https://www.at-bus.it/it) avant de partir. En voiture, laissez-la hors des remparts : P1 et P2 au sud, près de la Porta San Giovanni, P3 et P4 au nord. Le centre est une zone à trafic limité sous caméras : suivez les panneaux ZTL même si le GPS vous dit d’entrer. Horaires, tarifs des parkings et ZTL : [comment aller à San Gimignano](/how-to-get-to-san-gimignano/).
 
-Besoin d’une voiture pour le reste de la Toscane ? Comparez les locations sur [Booking.com Cars](https://www.booking.com/cars/index.html?aid=1437498).
+Besoin d’une voiture pour le reste de la Toscane ? Comparez les locations sur [Booking.com Cars](https://www.booking.com/cars/index.html?aid=1437498&label=sangimignanoguide).
 
 ---
 

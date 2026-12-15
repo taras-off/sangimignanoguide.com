@@ -86,7 +86,7 @@ Samochód daje najwięcej swobody, zwłaszcza jeśli łączysz San Gimignano ze 
 
 **Ze Sieny:** ta sama droga na północ do Poggibonsi, potem za drogowskazami. Około 40–45 minut.
 
-Jeśli potrzebujesz auta na dalszą podróż, porównaj wypożyczalnie w [Booking.com Cars](https://www.booking.com/cars/index.html?aid=1437498), także z odbiorem na lotniskach we Florencji i w Pizie.
+Jeśli potrzebujesz auta na dalszą podróż, porównaj wypożyczalnie w [Booking.com Cars](https://www.booking.com/cars/index.html?aid=1437498&label=sangimignanoguide), także z odbiorem na lotniskach we Florencji i w Pizie.
 
 ### Gdzie parkować
 

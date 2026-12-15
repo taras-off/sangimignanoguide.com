@@ -156,7 +156,7 @@ San Gimignano no tiene estación de tren.
 
 Desde Florencia no hay bus directo. Los horarios de Autolinee Toscane cambiaron el 7 de diciembre de 2026: consulta tu conexión en [at-bus.it](https://www.at-bus.it/it) antes de salir. Si vas en coche, déjalo fuera de las murallas: P1 y P2 al sur, junto a la Porta San Giovanni, y P3 y P4 al norte. El centro es zona de tráfico limitado con cámaras: sigue las señales de ZTL aunque el navegador te diga que entres. Horarios, tarifas de aparcamiento y ZTL en [cómo llegar a San Gimignano](/how-to-get-to-san-gimignano/).
 
-Si necesitas coche para el resto de la Toscana, compara alquileres en [Booking.com Cars](https://www.booking.com/cars/index.html?aid=1437498).
+Si necesitas coche para el resto de la Toscana, compara alquileres en [Booking.com Cars](https://www.booking.com/cars/index.html?aid=1437498&label=sangimignanoguide).
 
 ---
 

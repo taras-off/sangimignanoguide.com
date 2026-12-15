@@ -156,7 +156,7 @@ W San Gimignano nie ma stacji kolejowej.
 
 Z Florencji nie ma bezpośredniego autobusu. Rozkłady Autolinee Toscane zmieniły się 7 grudnia 2026 roku, więc sprawdź swój kurs na [at-bus.it](https://www.at-bus.it/it) przed wyjazdem. Samochód zostaw za murami: P1 i P2 na południu, przy Porta San Giovanni, P3 i P4 na północy. Centrum to strefa ograniczonego ruchu z kamerami – trzymaj się znaków ZTL, nawet jeśli nawigacja każe wjechać. Rozkłady, ceny parkingów i ZTL: [jak dojechać do San Gimignano](/how-to-get-to-san-gimignano/).
 
-Jeśli potrzebujesz auta na dalszą część Toskanii, porównaj wypożyczalnie w [Booking.com Cars](https://www.booking.com/cars/index.html?aid=1437498).
+Jeśli potrzebujesz auta na dalszą część Toskanii, porównaj wypożyczalnie w [Booking.com Cars](https://www.booking.com/cars/index.html?aid=1437498&label=sangimignanoguide).
 
 ---
 

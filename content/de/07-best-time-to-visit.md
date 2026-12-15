@@ -164,7 +164,7 @@ Wenn Sie alle drei besuchen, gilt dieselbe Logik der Jahreszeiten, aber eine and
 
 Wer San Gimignano von seiner besten Seite sehen will, übernachtet – nichts wirkt stärker. Die Tagesgäste fahren, in der Via San Matteo gehen die Lichter an, und am nächsten Morgen haben Sie die Straßen vor den Bussen. Da die meisten Besucher am selben Tag kommen und gehen, erleben Hotelgäste beide ruhigen Enden des Tages.
 
-[Hotels in und um San Gimignano vergleichen Sie bei Booking.com](https://www.booking.com/searchresults.html?ss=San+Gimignano&dest_id=-127559&dest_type=city&aid=1437498). Innerhalb der Mauern klären Sie die Zufahrt mit dem Auto wegen der Verkehrsbeschränkungszone vorher mit dem Hotel.
+[Hotels in und um San Gimignano vergleichen Sie bei Booking.com](https://www.booking.com/searchresults.html?ss=San+Gimignano&dest_id=-127559&dest_type=city&aid=1437498&label=sangimignanoguide). Innerhalb der Mauern klären Sie die Zufahrt mit dem Auto wegen der Verkehrsbeschränkungszone vorher mit dem Hotel.
 
 ---
 

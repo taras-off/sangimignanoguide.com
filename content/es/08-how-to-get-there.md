@@ -86,7 +86,7 @@ El coche es la forma más flexible de ver San Gimignano, sobre todo si lo combin
 
 **Desde Siena:** la misma vía hacia el norte hasta Poggibonsi y luego las indicaciones. Unos 40–45 minutos.
 
-Si necesitas coche para el resto del viaje, compara alquileres en [Booking.com Cars](https://www.booking.com/cars/index.html?aid=1437498), también con recogida en los aeropuertos de Florencia y Pisa.
+Si necesitas coche para el resto del viaje, compara alquileres en [Booking.com Cars](https://www.booking.com/cars/index.html?aid=1437498&label=sangimignanoguide), también con recogida en los aeropuertos de Florencia y Pisa.
 
 ### Dónde aparcar
 

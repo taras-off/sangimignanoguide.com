@@ -86,7 +86,7 @@ L’auto è il modo più flessibile per vedere San Gimignano, soprattutto se la 
 
 **Da Siena:** la stessa strada verso nord fino a Poggibonsi, poi le indicazioni. Circa 40–45 minuti.
 
-Se ti serve un’auto per il resto del viaggio, confronta i noleggi su [Booking.com Cars](https://www.booking.com/cars/index.html?aid=1437498), anche con ritiro negli aeroporti di Firenze e Pisa.
+Se ti serve un’auto per il resto del viaggio, confronta i noleggi su [Booking.com Cars](https://www.booking.com/cars/index.html?aid=1437498&label=sangimignanoguide), anche con ritiro negli aeroporti di Firenze e Pisa.
 
 ### Dove parcheggiare
 

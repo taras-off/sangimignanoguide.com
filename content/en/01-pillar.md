@@ -158,7 +158,7 @@ San Gimignano has no train station. Your options:
 
 There is no direct bus from Florence. Autolinee Toscane timetables changed on 7 December 2026, so check your runs on [at-bus.it](https://www.at-bus.it/it) before you travel. If you drive, park outside the walls: P1 and P2 on the south side near Porta San Giovanni, P3 and P4 on the north side. The historic centre is a camera-controlled limited-traffic zone, so follow the ZTL signs even if your satnav says otherwise. Timetables, parking rates and the ZTL are covered on our [how to get to San Gimignano](/how-to-get-to-san-gimignano/) page.
 
-If you need a car for the wider Tuscany trip, you can compare rentals on [Booking.com Cars](https://www.booking.com/cars/index.html?aid=1437498).
+If you need a car for the wider Tuscany trip, you can compare rentals on [Booking.com Cars](https://www.booking.com/cars/index.html?aid=1437498&label=sangimignanoguide).
 
 ---
 

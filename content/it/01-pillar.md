@@ -156,7 +156,7 @@ San Gimignano non ha stazione ferroviaria.
 
 Da Firenze non c’è un bus diretto. Gli orari di Autolinee Toscane sono cambiati il 7 dicembre 2026: controlla la tua corsa su [at-bus.it](https://www.at-bus.it/it) prima di partire. In auto, lasciala fuori dalle mura: P1 e P2 a sud, vicino a Porta San Giovanni, P3 e P4 a nord. Il centro è ZTL con telecamere: segui i cartelli anche se il navigatore ti manda dentro. Orari, tariffe dei parcheggi e ZTL in [come arrivare a San Gimignano](/how-to-get-to-san-gimignano/).
 
-Se ti serve un’auto per il resto della Toscana, confronta i noleggi su [Booking.com Cars](https://www.booking.com/cars/index.html?aid=1437498).
+Se ti serve un’auto per il resto della Toscana, confronta i noleggi su [Booking.com Cars](https://www.booking.com/cars/index.html?aid=1437498&label=sangimignanoguide).
 
 ---
 

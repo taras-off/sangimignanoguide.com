@@ -164,7 +164,7 @@ Si vas a ver las tres, la lógica de la estación es la misma, pero la de la hor
 
 Si quieres San Gimignano en su mejor versión, pasar una noche es lo más eficaz que puedes hacer. Los excursionistas se van, se encienden las luces de la Via San Matteo y a la mañana siguiente tienes las calles antes que los autobuses. Como casi todos vienen y se van el mismo día, quien duerme allí disfruta de los dos extremos tranquilos.
 
-Puedes [comparar hoteles en San Gimignano y alrededores en Booking.com](https://www.booking.com/searchresults.html?ss=San+Gimignano&dest_id=-127559&dest_type=city&aid=1437498). Dentro de las murallas, acuerda con el hotel el acceso en coche por la zona de tráfico limitado.
+Puedes [comparar hoteles en San Gimignano y alrededores en Booking.com](https://www.booking.com/searchresults.html?ss=San+Gimignano&dest_id=-127559&dest_type=city&aid=1437498&label=sangimignanoguide). Dentro de las murallas, acuerda con el hotel el acceso en coche por la zona de tráfico limitado.
 
 ---
 

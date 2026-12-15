@@ -156,7 +156,7 @@ San Gimignano hat keinen Bahnhof.
 
 Aus Florenz gibt es keinen Direktbus. Die Fahrpläne von Autolinee Toscane haben sich am 7. Dezember 2026 geändert – prüfen Sie Ihre Verbindung vor der Fahrt auf [at-bus.it](https://www.at-bus.it/it). Mit dem Auto parken Sie außerhalb der Mauern: P1 und P2 im Süden an der Porta San Giovanni, P3 und P4 im Norden. Die Altstadt ist eine kameraüberwachte Verkehrsbeschränkungszone: Halten Sie sich an die ZTL-Schilder, auch wenn das Navi etwas anderes sagt. Fahrpläne, Parkgebühren und ZTL unter [Anreise nach San Gimignano](/how-to-get-to-san-gimignano/).
 
-Brauchen Sie ein Auto für die restliche Toskana, vergleichen Sie Mietwagen bei [Booking.com Cars](https://www.booking.com/cars/index.html?aid=1437498).
+Brauchen Sie ein Auto für die restliche Toskana, vergleichen Sie Mietwagen bei [Booking.com Cars](https://www.booking.com/cars/index.html?aid=1437498&label=sangimignanoguide).
 
 ---
 
