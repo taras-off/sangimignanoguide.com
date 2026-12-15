@@ -164,7 +164,7 @@ Jeśli odwiedzasz wszystkie trzy, logika pór roku jest ta sama, ale logika godz
 
 Jeśli chcesz zobaczyć San Gimignano w najlepszym wydaniu, nocleg działa najskuteczniej. Jednodniowi turyści odjeżdżają, wzdłuż Via San Matteo zapalają się światła, a następnego ranka masz ulice przed autokarami. Ponieważ większość przyjeżdża i wyjeżdża tego samego dnia, gość hotelowy ma dla siebie oba spokojne krańce dnia.
 
-Możesz [porównać hotele w San Gimignano i okolicy na Booking.com](https://www.booking.com/searchresults.html?ss=San+Gimignano&aid=1437498). W murach ustal z hotelem wcześniej dojazd samochodem ze względu na strefę ograniczonego ruchu.
+Możesz [porównać hotele w San Gimignano i okolicy na Booking.com](https://www.booking.com/searchresults.html?ss=San+Gimignano&dest_id=-127559&dest_type=city&aid=1437498). W murach ustal z hotelem wcześniej dojazd samochodem ze względu na strefę ograniczonego ruchu.
 
 ---
 

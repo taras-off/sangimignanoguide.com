@@ -164,7 +164,7 @@ Si vous voyez les trois, la logique des saisons est la même, celle des heures d
 
 Pour voir San Gimignano sous son meilleur jour, passer une nuit est ce qu’il y a de plus efficace. Les excursionnistes repartent, les lumières s’allument le long de la Via San Matteo, et le lendemain matin vous avez les rues avant les cars. Comme presque tous les visiteurs arrivent et repartent le jour même, celui qui dort sur place profite des deux bouts tranquilles de la journée.
 
-Vous pouvez [comparer les hôtels de San Gimignano et des environs sur Booking.com](https://www.booking.com/searchresults.html?ss=San+Gimignano&aid=1437498). Dans les remparts, réglez l’accès en voiture avec l’hôtel à l’avance, à cause de la zone à trafic limité.
+Vous pouvez [comparer les hôtels de San Gimignano et des environs sur Booking.com](https://www.booking.com/searchresults.html?ss=San+Gimignano&dest_id=-127559&dest_type=city&aid=1437498). Dans les remparts, réglez l’accès en voiture avec l’hôtel à l’avance, à cause de la zone à trafic limité.
 
 ---
 

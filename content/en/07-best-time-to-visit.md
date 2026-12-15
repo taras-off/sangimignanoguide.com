@@ -167,7 +167,7 @@ If you are seeing all three, the season logic is the same, but the hour logic di
 
 If you want San Gimignano at its best, staying one night is the most effective step you can take. The day visitors leave, the lights come on along Via San Matteo, and the next morning you get the streets before the coaches. Because most visitors come and go the same day, a hotel guest gets both quiet ends of the day.
 
-You can [compare hotels in and around San Gimignano on Booking.com](https://www.booking.com/searchresults.html?ss=San+Gimignano&aid=1437498). Inside the walls, arrange car access with the hotel in advance because of the limited-traffic zone.
+You can [compare hotels in and around San Gimignano on Booking.com](https://www.booking.com/searchresults.html?ss=San+Gimignano&dest_id=-127559&dest_type=city&aid=1437498). Inside the walls, arrange car access with the hotel in advance because of the limited-traffic zone.
 
 ---
 
